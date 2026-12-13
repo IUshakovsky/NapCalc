@@ -49,5 +49,5 @@
   {% for product in site.data.affiliate_products limit:2 %}
   <a href="{{ product.url }}{% if affiliate_tag != "" %}&amp;tag={{ affiliate_tag }}{% endif %}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"calculator_result"}'>{{ product.name | downcase }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
   {% endfor %}
-  <small>Affiliate links support TinyRests at no extra cost.</small>
+  {% if affiliate_tag != "" %}<small>As an Amazon Associate, TinyRests earns from qualifying purchases.</small>{% endif %}
 </div>
