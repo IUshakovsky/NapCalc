@@ -116,3 +116,6 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - scripts/
+
+# Optional Amazon Associates tracking ID. Add the tag here to make affiliate links commission-bearing.
+amazon_associates_tag: ""

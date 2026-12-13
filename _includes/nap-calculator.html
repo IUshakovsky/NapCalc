@@ -36,9 +36,18 @@
     </div>
   </div>
 
-  <button type="submit" class="btn btn-primary w-100 calculate-btn" data-ga-event="calculator_submitted">Calculate nap schedule</button>
+  <button type="submit" class="btn btn-primary w-100 calculate-btn">Calculate nap schedule</button>
   <p class="privacy-microcopy">Exact times are not sent to TinyRests. You choose whether to export, share, or email the schedule. Analytics use is explained in the <a href="/privacy/">privacy policy</a>.</p>
   <noscript><p class="warning-box"><strong>JavaScript is required for the calculator.</strong> The calculation runs locally in your browser; no schedule data is sent to a TinyRests server.</p></noscript>
 </form>
 
 <div id="output" class="output-box d-none mt-4" aria-live="polite"></div>
+
+{% assign affiliate_tag = site.amazon_associates_tag | default: "" %}
+<div class="result-gear d-none" aria-label="Sleep gear suggestions">
+  <span>Helpful for protecting naps:</span>
+  {% for product in site.data.affiliate_products limit:2 %}
+  <a href="{{ product.url }}{% if affiliate_tag != "" %}&amp;tag={{ affiliate_tag }}{% endif %}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"calculator_result"}'>{{ product.name | downcase }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
+  {% endfor %}
+  <small>Affiliate links support TinyRests at no extra cost.</small>
+</div>

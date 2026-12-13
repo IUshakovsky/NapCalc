@@ -3,8 +3,9 @@
   <h2 id="affiliate-gear-heading">Sleep gear parents often compare</h2>
   <p class="affiliate-disclosure">Product links may be affiliate links. If you buy through one, TinyRests may earn a commission at no extra cost to you. Placement is never sold.</p>
   <div class="gear-grid">
+    {% assign affiliate_tag = site.amazon_associates_tag | default: "" %}
     {% for product in site.data.affiliate_products %}
-    <a class="gear-card" href="{{ product.url }}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"{{ include.location | default: "unknown" }}"}'>
+    <a class="gear-card" href="{{ product.url }}{% if affiliate_tag != "" %}&amp;tag={{ affiliate_tag }}{% endif %}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"{{ include.location | default: "unknown" }}"}'>
       <strong>{{ product.name }}</strong>
       <span>{{ product.description }}</span>
       <em>{{ product.cta }}</em>

@@ -8,6 +8,11 @@
   description: "A darker room helps protect early mornings and makes daytime sleep cues more consistent."
   url: "https://www.amazon.com/s?k=nursery+blackout+curtains"
   cta: "Compare blackout curtains"
+- id: sleep-sack
+  name: "Sleep sack"
+  description: "A wearable blanket keeps bedtime simple without loose bedding; choose the size and warmth rating for the season."
+  url: "https://www.amazon.com/s?k=baby+sleep+sack"
+  cta: "Compare sleep sacks"
 - id: toddler-clock
   name: "Toddler wake clock"
   description: "A simple color cue can help older toddlers understand when it is time to stay in bed or get up."

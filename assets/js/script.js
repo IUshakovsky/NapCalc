@@ -430,6 +430,13 @@ document.addEventListener('DOMContentLoaded', function() {
       return;
     }
 
+    trackEvent('calculator_submitted', {
+      age_months: age,
+      custom_naps: !isNaN(customNaps),
+      custom_nap_length: !isNaN(customNapLength),
+      trigger: e.isTrusted ? 'manual' : 'auto'
+    });
+
     const defaults = getAgeDefaults(age);
     const hasCustomNapLength = !isNaN(customNapLength) && customNapLength >= 20 && customNapLength <= 180;
     const requestedNapLength = hasCustomNapLength ? customNapLength : null;
@@ -643,6 +650,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     output.classList.remove('d-none');
+    const resultGear = document.querySelector('.result-gear');
+    if (resultGear) resultGear.classList.remove('d-none');
     trackEvent('calculator_completed', {
       age_months: age,
       naps: naps,
