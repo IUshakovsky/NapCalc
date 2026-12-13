@@ -1,20 +1,17 @@
 ---
 layout: post
 title: "Smooth Schedules: Mastering Nap Transitions for Toddlers"
+seo_title: "Toddler Nap Transitions: Timing & Examples | TinyRests"
+seo_title: "Toddler Nap Transitions: Timing & Examples | TinyRests"
 date: 2026-01-13 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [nap-transitions, toddlers, wake-windows, nap-schedule, toddler-sleep]
-excerpt: "Practical, science-backed strategies to move your toddler from multiple naps to one (or none) with less meltdowns, better nights, and predictable days."
+excerpt: "Practical, science-backed strategies to move your toddler from multiple naps to one (or none) with fewer meltdowns, better nights, and predictable days."
 image: "/assets/images/blog/smooth-schedules-nap-transitions-toddlers.jpg"
+image_alt: "A split scene of a toddler playing in sunlight and sleeping in a dark bedroom"
 ---
 
-# Smooth Schedules: Mastering Nap Transitions for Toddlers
-
-Your toddler who slept like clockwork now refuses the morning nap and melts down by 4 PM. Sound familiar?
-
-Nap transitions are chaotic but predictable. With the right timing, you can move from chaos to calm in 2-4 weeks.
-
-This guide covers when your child is ready, how to adjust wake windows gradually, and how to protect nighttime sleep during the shift.
+A toddler who suddenly refuses the morning nap may be ready for a schedule change—or may simply be overtired, sick, teething, or coming off a rough week. Telling the difference matters because dropping a nap too early usually makes nights worse. Use the readiness signs, pacing plans, and troubleshooting scenarios here before moving bedtime or removing a nap.
 
 ---
 
@@ -62,9 +59,9 @@ According to Sleep Foundation guidance, toddlers (12-24 months) need 11-14 total
 
 ---
 
-## The Step-by-Step Transition Plan That Actually Works
+## The Step-by-Step Transition Plan
 
-Rushing nap transitions creates overtired toddlers, bedtime chaos, and night wakings. Gradual changes win every time.
+Rushing nap transitions can contribute to overtiredness, difficult bedtimes, and night wakings. Gradual changes are usually easier to sustain.
 
 ### Step 1: Track Sleep for 7-10 Days (No Guessing)
 
@@ -242,7 +239,7 @@ Nap dropped: If nighttime sleep stays 11 hours, total drops to 11 hours—move b
 - Implement daily quiet time (1:00-2:00 PM) whether or not they sleep
 - On nap days: wake by 2:30 PM, bedtime 8:00 PM
 - On no-nap days: quiet time still happens, bedtime moves to 7:00 PM
-- Keep wake time consistent (7:00 AM) to prevent schedule chaos
+- Keep wake time consistent (7:00 AM) to keep the schedule stable
 - Gradually phase out nap opportunity over 4-8 weeks, maintaining quiet time
 
 ---
@@ -325,3 +322,12 @@ Ready to stop guessing about wake windows? [Use TinyRests]({{ '/' | relative_url
 **Related:** For younger babies, see our guide on [Understanding Wake Windows]({% post_url 2025-12-25-wake-windows-baby-sleep %}).
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [HealthyChildren.org (AAP): pediatrician discussion of sleep needs and wake windows](https://www.healthychildren.org/English/tips-tools/healthy-children-podcast/Pages/episode-022-sleep-how-much-do-kids-need-and-how-do-we-help-them-get-it.aspx)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+- [HealthyChildren.org (AAP): healthy sleep habits, including screen-free time before bed](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

@@ -1,20 +1,16 @@
 ---
 layout: post
-title: "Soothe a Fussy Toddler Before Bedtime: 8 Science-Backed Tips"
+title: "How to Soothe a Fussy Toddler Before Bedtime"
+seo_title: "Soothe a Fussy Toddler Before Bed: 8 Tips | TinyRests"
 date: 2026-03-16 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [soothe toddler bedtime, toddler sleep, bedtime routine, wake windows, screen time]
 excerpt: "Bedtime battles don't have to be nightly. Learn why toddlers get fussy and use 8 science-backed strategies to make bedtime calm and predictable."
 image: "/assets/images/blog/soothe-toddler-bedtime.jpg"
+image_alt: "A toddler sleeping peacefully in a bed in a dim room"
 ---
 
-# Soothe a Fussy Toddler Before Bedtime: 8 Science-Backed Tips
-
-Your sweet toddler turns feral the moment pajamas appear. Sound familiar?
-
-You're not imagining it. As sleep pressure builds and the day's stimulation piles up, even the most easygoing kids become clingy, defiant, or suspiciously energetic. The good news: small, consistent changes can lower bedtime resistance, shorten settling time, and improve overnight sleep within days.
-
-In this guide, you'll learn exactly why toddlers unravel at the end of the day and walk through eight practical, evidence-based strategies to make lights-out feel calm instead of chaotic.
+A toddler who becomes clingy or defiant at pajama time is often reacting to accumulated stimulation, separation, hunger, or a poorly timed nap rather than simply trying to prolong the evening. The first job is to lower input; the second is to keep your response predictable. Try the eight settling strategies in sequence, changing one variable at a time so you can tell what actually helps.
 
 ---
 
@@ -67,7 +63,7 @@ Multiple studies—including a large 2019 review in *Sleep Medicine Reviews*—l
 
 ### 3. Dim Lights and Power Down Screens 60 Minutes Before Bed
 
-Lower household lighting and end screen time at least one hour before bedtime. A 2022 University of Colorado study found that even modest evening light exposure suppressed melatonin by up to 88% in preschoolers and delayed their circadian clock.
+Lower household lighting and end screen time at least one hour before bedtime. [A 2022 University of Colorado study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/) found that evening light exposure strongly suppressed melatonin in preschoolers and kept it low after the light exposure ended.
 
 If you need a wind-down activity, choose tactile play, a warm bath, or quiet books instead of videos.
 
@@ -119,7 +115,7 @@ Behavioral strategies—routine, timing, environment—are the first-line approa
 
 ### The Second-Wind Toddler Who Runs Laps at 8 p.m.
 
-Shift the nap slightly earlier for a week and bring bedtime forward by 20 minutes. Protect the last hour with dim lights, no screens, and quiet play. Research from the University of Colorado (2022) shows even minor evening light exposure can delay melatonin production in preschoolers significantly.
+Shift the nap slightly earlier for a week and bring bedtime forward by 20 minutes. Protect the last hour with dim lights, no screens, and quiet play. Research from the University of Colorado (2022) shows even modest evening light exposure can interfere with melatonin production in preschoolers.
 
 **Example:** If the nap currently ends at 3:00 p.m. and bedtime is 8:00 p.m., try capping the nap by 2:30 p.m. and starting the bedtime routine at 7:10 p.m.
 
@@ -160,3 +156,13 @@ When you need help dialing in nap timing and wake windows for your child's age, 
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [Hartstein et al., Journal of Pineal Research (2022): evening light sensitivity in preschool-aged children](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/)
+- [Mindell et al., Sleep (2009): a nightly bedtime routine improved infant and toddler sleep](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894/)
+- [HealthyChildren.org (AAP): bedtime trouble in toddlers](https://www.healthychildren.org/English/healthy-living/sleep/Pages/bedtime-trouble.aspx)
+- [American Academy of Sleep Medicine: pediatric sleep duration recommendations](https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

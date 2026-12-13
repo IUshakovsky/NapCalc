@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Restful Days: Balancing Naps and Nighttime Sleep in Toddlers"
+seo_title: "Toddler Naps and Night Sleep: Balance Both | TinyRests"
 date: 2026-02-03 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [toddler naps, nighttime sleep, wake windows, bedtime routine, circadian rhythm]
 excerpt: "Worried that daytime naps are stealing from nighttime sleep? Learn the science of toddler sleep pressure and circadian timing, plus practical steps to balance naps and bedtime without battles."
 image: "/assets/images/blog/restful-days-balancing-naps-night-sleep-toddlers.jpg"
+image_alt: "A planet-and-star nursery mobile hanging in a calm baby room"
 ---
 
-# Restful Days: Balancing Naps and Nighttime Sleep in Toddlers
-
-Your toddler naps like a champion—then parties until 10 p.m. Sound familiar? You're juggling a daily puzzle where the pieces keep shifting. The good news: balancing naps and nighttime sleep in toddlers isn't about choosing sides. It's about working with your child's natural biology so both day and night feel restorative. In this guide, we'll break down the science of sleep pressure and circadian rhythm, share what research says about naps and nights, and give you practical steps to adjust timing, length, and routines for smoother days and easier bedtimes.
+A long afternoon nap can be restorative for the child and still leave too little sleep pressure for a 7:30 bedtime. The reverse is also true: cutting naps too aggressively can produce a wired, overtired evening. Balancing daytime and nighttime sleep means choosing nap timing and length around total sleep needs, then watching the child's response for several days before changing course.
 
 ---
 
@@ -164,3 +164,11 @@ When you're ready to map out age-appropriate nap timing, [try TinyRests]({{ '/' 
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+- [HealthyChildren.org (AAP): healthy sleep habits for children](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

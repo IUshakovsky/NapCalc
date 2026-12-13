@@ -2,27 +2,18 @@
 permalink: /404.html
 layout: page
 title: Page Not Found
-description: Sorry, the page you requested on TinyRests cannot be found. Please check the URL or navigate back to our homepage.
+seo_title: "Page Not Found | TinyRests"
+description: "The requested TinyRests page was not found. Use the nap calculator or browse schedules by age."
+hide_title: true
+noindex: true
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-  
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+<div class="content-page calculator-card text-center">
+  <h1>Page not found</h1>
+  <p>The URL may have moved, or the link may be old.</p>
+  <div class="action-buttons" style="justify-content: center;">
+    <a href="{{ '/' | relative_url }}" class="btn btn-primary">Open the nap calculator</a>
+    <a href="{{ '/nap-schedule/' | relative_url }}" class="btn btn-outline">Browse schedules by age</a>
+  </div>
+  <p><a href="{{ '/blog/' | relative_url }}">Read the sleep guides</a> or <a href="{{ '/contact/' | relative_url }}">report a broken link</a>.</p>
 </div>

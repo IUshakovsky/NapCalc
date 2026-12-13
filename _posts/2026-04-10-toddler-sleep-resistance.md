@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Why Toddlers Resist Sleep—and How to Help Them Settle"
+seo_title: "Why Toddlers Resist Sleep and How to Help | TinyRests"
 date: 2026-04-10 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [toddler sleep resistance, toddler sleep, bedtime routine, wake windows, naps, circadian rhythm]
-except: "Toddler refusing bedtime or naps? Understand the real reasons behind toddler sleep resistance and evidence-based, gentle fixes that actually work."
+excerpt: "Toddler refusing bedtime or naps? Understand the real reasons behind toddler sleep resistance and evidence-based, gentle fixes that actually work."
 image: "/assets/images/blog/toddler-sleep-resistance-bedtime-routine.jpg"
+image_alt: "A child walking through a dark hallway at bedtime"
 ---
 
-# Why Toddlers Resist Sleep—and How to Help Them Settle
-
-Your toddler treats bedtime like a negotiation. "One more book." "I need water." "My leg itches." Sound familiar? You're not imagining it—bedtime resistance peaks during toddlerhood, driven by biology, brain development, and good old-fashioned boundary-testing. The reality: most causes are predictable and fixable with small, consistent changes. Here's why your toddler fights sleep and what actually works.
+Bedtime resistance can look like stalling, negotiation, tears, or sudden bursts of energy, but those behaviors have different triggers. Overtiredness, insufficient daytime sleep pressure, separation anxiety, inconsistent limits, and bright evening light require different responses. Start with the diagnostic guide below, then choose a targeted change instead of adding more rules to an already difficult evening.
 
 ---
 
@@ -26,7 +26,7 @@ Pediatric sleep experts agree: bedtime struggles in young children usually stem 
 
 Think of toddler sleep as a three-part puzzle: circadian rhythm (body clock), sleep pressure, and learned behavior.
 
-**The circadian clock is set by light.** Evening light—especially bright, cool light from screens or overhead fixtures—delays melatonin production and pushes bedtime later. Research published in Physiological Reports found that preschoolers are highly sensitive to light in the hour before bed.
+**The circadian clock is set by light.** Evening light—especially bright, cool light from screens or overhead fixtures—delays melatonin production and pushes bedtime later. [Research published in the Journal of Pineal Research](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/) found that preschoolers are highly sensitive to light in the hour before bed.
 
 **Sleep pressure builds during wake time.** If naps run too long or too late, your toddler may not be sleepy at bedtime. If naps are mistimed or skipped during a transition, evening brings a "second wind" and more resistance.
 
@@ -58,7 +58,7 @@ Even household light can delay melatonin in preschoolers. Screens add blue-enric
 
 ### 4. Nap Transitions in Progress
 
-Moving from two naps to one, or from one nap toward quiet time, temporarily disrupts sleep. Many toddlers consolidate to one midday nap during the second year. By preschool years, some stop napping entirely while still needing robust nighttime sleep.
+Moving from two naps to one, or from one nap toward quiet time, temporarily disrupts sleep. Many toddlers consolidate to one midday nap during the second year. By preschool years, some stop napping entirely while still needing sufficient nighttime sleep.
 
 **Why it works:** Adjusting wake windows and protecting an age-appropriate midday nap (or quiet time) stabilizes bedtime tiredness without tipping into that wired "second wind."
 
@@ -137,3 +137,12 @@ Ready to dial in age-appropriate wake windows and nap timing? [Try TinyRests]({{
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [Mindell et al., Sleep (2009): a nightly bedtime routine improved infant and toddler sleep](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894/)
+- [HealthyChildren.org (AAP): bedtime trouble in toddlers](https://www.healthychildren.org/English/healthy-living/sleep/Pages/bedtime-trouble.aspx)
+- [American Academy of Sleep Medicine: pediatric sleep duration recommendations](https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

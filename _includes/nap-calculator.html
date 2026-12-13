@@ -1,0 +1,44 @@
+{%- assign default_age = include.default_age | append: '' -%}
+<form id="napForm" class="nap-calculator-form" data-auto-calculate="{{ include.auto_calculate | default: false }}">
+  <div class="mb-3">
+    <label for="age" class="form-label">Child's age</label>
+    <select id="age" name="age" class="form-control form-select" required>
+      <option value="">Select age</option>
+      <option value="2"{% if default_age == '2' %} selected{% endif %}>0–3 months</option>
+      {% for month in (4..36) %}
+      {% assign month_string = month | append: '' %}
+      <option value="{{ month }}"{% if default_age == month_string %} selected{% endif %}>{{ month }} months</option>
+      {% endfor %}
+    </select>
+  </div>
+
+  <div class="form-grid">
+    <div class="mb-3">
+      <label for="wakeTime" class="form-label">Wake-up time</label>
+      <input type="time" id="wakeTime" class="form-control" value="{{ include.default_wake }}" required/>
+    </div>
+
+    <div class="mb-3">
+      <label for="bedTime" class="form-label">Desired bedtime</label>
+      <input type="time" id="bedTime" class="form-control" value="{{ include.default_bedtime }}" required/>
+    </div>
+  </div>
+
+  <div class="form-grid">
+    <div class="mb-3">
+      <label for="napCount" class="form-label">Number of naps <span class="optional-label">optional</span></label>
+      <input type="number" id="napCount" class="form-control" min="1" max="4" value="{{ include.default_naps }}" placeholder="Auto"/>
+    </div>
+
+    <div class="mb-3">
+      <label for="napLength" class="form-label">Average nap length <span class="optional-label">optional</span></label>
+      <input type="number" id="napLength" class="form-control" min="20" max="180" value="{{ include.default_nap_length }}" placeholder="Minutes"/>
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-primary w-100 calculate-btn" data-ga-event="calculator_submitted">Calculate nap schedule</button>
+  <p class="privacy-microcopy">Exact times are not sent to TinyRests. You choose whether to export, share, or email the schedule. Analytics use is explained in the <a href="/privacy/">privacy policy</a>.</p>
+  <noscript><p class="warning-box"><strong>JavaScript is required for the calculator.</strong> The calculation runs locally in your browser; no schedule data is sent to a TinyRests server.</p></noscript>
+</form>
+
+<div id="output" class="output-box d-none mt-4" aria-live="polite"></div>

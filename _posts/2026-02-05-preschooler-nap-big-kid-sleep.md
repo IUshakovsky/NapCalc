@@ -1,16 +1,17 @@
 ---
 layout: post
 title: "Mastering the Preschooler Nap: Transitioning to Big Kid Sleep"
+seo_title: "Preschooler Nap Transition: When to Drop It | TinyRests"
+seo_title: "Preschooler Nap Transition: When to Drop It | TinyRests"
 date: 2026-02-05 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [preschooler nap, big kid sleep, nap transition, wake windows, toddler sleep]
 excerpt: "Learn when and how preschoolers transition away from naps, how much sleep 3–5 year-olds need, and practical steps to protect big kid sleep without melatonin or bedtime battles."
 image: "/assets/images/blog/preschooler-nap-transition.jpg"
+image_alt: "A child sitting near a window in warm evening light during the nap transition years"
 ---
 
-Your preschooler refuses naptime, yet melts down at dinner. Or they nap perfectly but won't sleep until 10 p.m. Welcome to the preschool nap transition—one of the trickiest sleep phases for parents to navigate.
-
-Here's the paradox: some days your 4-year-old crashes in the car before you reach home. Other days they sprint through "quiet time" like it's recess. According to the CDC and American Academy of Sleep Medicine (AASM), preschoolers need 10–13 hours in 24 hours total, including naps if they still take them. The goal isn't winning the nap battle—it's protecting healthy sleep as your child naturally consolidates into big kid sleep patterns.
+At three or four, sleep needs stop fitting neatly into either a toddler schedule or a school-age one. Some children still need a daily nap; others do better with quiet time plus an earlier bedtime, and many alternate between the two. This guide explains how to spot which pattern your preschooler is in and how to protect the CDC/AASM-recommended 10–13 hours of daily sleep during the transition.
 
 ---
 
@@ -213,3 +214,12 @@ Want age-appropriate wake windows and sample schedules you can test this week? [
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [HealthyChildren.org (AAP): pediatrician discussion of sleep needs and wake windows](https://www.healthychildren.org/English/tips-tools/healthy-children-podcast/Pages/episode-022-sleep-how-much-do-kids-need-and-how-do-we-help-them-get-it.aspx)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+- [HealthyChildren.org (AAP): healthy sleep habits, including screen-free time before bed](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

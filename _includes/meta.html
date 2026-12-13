@@ -1,0 +1,45 @@
+{%- assign canonical_path = page.url | replace: 'index.html', '' -%}
+{%- assign page_title = page.seo_title -%}
+{%- unless page_title -%}
+  {%- if page.title and page.title != site.title -%}
+    {%- assign page_title = page.title | append: ' | ' | append: site.title_short -%}
+  {%- else -%}
+    {%- assign page_title = site.title | append: ' — Baby & Toddler Nap Schedule Calculator' -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- assign page_description = page.description | default: page.excerpt | strip_html | strip_newlines | strip | truncate: 165 -%}
+{%- unless page_description or page_description != '' -%}
+  {%- assign page_description = site.description | strip_newlines | truncate: 165 -%}
+{%- endunless -%}
+{%- if paginator and paginator.page > 1 -%}
+  {%- assign page_title = page.title | append: ' | ' | append: site.title_short -%}
+  {%- assign page_description = 'Toddler sleep articles, nap transition guides, wake window explanations, and bedtime routine advice. Archive page ' | append: paginator.page | append: '.' -%}
+{%- endif -%}
+{%- assign page_image = page.image | default: site.logo | absolute_url -%}
+{%- if page.collection == 'posts' or page.collection == 'nap_schedules' -%}
+  {%- assign og_type = 'article' -%}
+{%- else -%}
+  {%- assign og_type = 'website' -%}
+{%- endif -%}
+<title>{{ page_title | strip_html | escape }}</title>
+<meta name="description" content="{{ page_description | escape }}">
+<meta name="author" content="{{ page.author | default: site.author.name | escape }}">
+<link rel="canonical" href="{{ canonical_path | absolute_url }}">
+{%- if page.noindex or paginator.page > 1 %}
+<meta name="robots" content="noindex,follow">
+{%- endif %}
+<meta property="og:title" content="{{ page_title | strip_html | escape }}">
+<meta property="og:description" content="{{ page_description | escape }}">
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:url" content="{{ canonical_path | absolute_url }}">
+<meta property="og:image" content="{{ page_image }}">
+<meta property="og:site_name" content="{{ site.title_short }}">
+{%- if page.collection == 'posts' %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<meta property="article:modified_time" content="{{ page.last_modified_at | default: page.date | date_to_xmlschema }}">
+<meta property="article:author" content="{{ site.author.url }}">
+{%- endif %}
+<meta name="twitter:card" content="{{ site.twitter.card | default: 'summary_large_image' }}">
+<meta name="twitter:title" content="{{ page_title | strip_html | escape }}">
+<meta name="twitter:description" content="{{ page_description | escape }}">
+<meta name="twitter:image" content="{{ page_image }}">

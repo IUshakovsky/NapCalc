@@ -1,0 +1,41 @@
+---
+layout: page
+title: "Contact TinyRests"
+seo_title: "Contact TinyRests: Corrections and Calculator Feedback"
+subtitle: "Corrections, calculator feedback, partnerships, and product questions"
+description: "Contact TinyRests about corrections, calculator feedback, partnerships, embedding, or child sleep content questions."
+permalink: /contact/
+---
+
+<div class="content-page calculator-card">
+  <div class="page-content">
+    <p>The fastest route is email: <a href="mailto:{{ site.email }}"><strong>{{ site.email }}</strong></a>.</p>
+
+    <h2>What to send</h2>
+    <ul>
+      <li><strong>Corrections:</strong> the page URL, the exact statement, and a stronger source if you have one.</li>
+      <li><strong>Calculator feedback:</strong> the age, wake time, bedtime, nap count, and what looked wrong.</li>
+      <li><strong>Sleep consultants and clinicians:</strong> your credentials, website, and the kind of collaboration you have in mind.</li>
+      <li><strong>Product or affiliate questions:</strong> the product category and whether samples or sponsorship are involved. Sponsored placements are not accepted.</li>
+    </ul>
+
+    <h2>Contact form</h2>
+    <form class="contact-form" data-email-capture data-form-type="contact" data-endpoint="{{ site.email_capture_endpoint }}" action="https://formsubmit.co/{{ site.email }}" method="POST">
+      <input type="hidden" name="_subject" value="TinyRests contact form">
+      <input type="hidden" name="_honey" value="">
+      <input type="hidden" name="source" value="contact_page">
+      <div class="mb-3">
+        <label class="form-label" for="contactEmail">Your email</label>
+        <input class="form-control" id="contactEmail" type="email" name="email" autocomplete="email" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="contactMessage">Message</label>
+        <textarea class="form-control" id="contactMessage" name="message" rows="6" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Send message</button>
+      <p class="form-status" role="status"></p>
+    </form>
+
+    <p class="privacy-note-small">Messages are processed by FormSubmit and delivered to TinyRests by email. Do not send urgent medical information here.</p>
+  </div>
+</div>

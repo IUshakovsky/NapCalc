@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "How to Use Transitions for Tantrum‑Free Wake Times: A Science‑Backed Guide"
+title: "How to Use Transitions for Calmer Wake Times"
+seo_title: "Tantrum-Free Wake-Time Transitions for Toddlers | TinyRests"
 date: 2026-04-04 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [transitions for wake times, wake windows, toddler tantrums, bedtime routine, nap transitions]
 excerpt: "Tame wake‑time tantrums with science‑based transition strategies. Learn how routines, light, timing, and simple scripts make waking smoother for babies and toddlers."
 image: "/assets/images/blog/tantrum-free-wake-transitions.jpg"
+image_alt: "A mother holding a baby beside a bright window after waking"
 ---
 
-# How to Use Transitions for Tantrum‑Free Wake Times: A Science‑Backed Guide
-
-Wake time at your house feels like wrestling a tiny, furious octopus. You're not alone. But here's the good news: small, consistent transition steps can turn chaos into calm. In this guide, you'll learn how to use age‑appropriate wake windows, simple routines, and timing cues to smooth wake‑ups and reduce tantrums—all grounded in trusted pediatric sleep science.
+Morning transitions fail for different reasons: the child may still be tired, hungry, disoriented, or unhappy that play has ended. A wake-time routine can reduce friction by making the first ten minutes predictable and by matching the day's first wake window to the child's age. Use the scripts, timing examples, and troubleshooting table below for smoother wake-ups and fewer morning battles.
 
 ---
 
@@ -161,3 +161,12 @@ Ready to nail age‑based wake windows? [Use TinyRests]({{ '/' | relative_url }}
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [HealthyChildren.org (AAP): pediatrician discussion of sleep needs and wake windows](https://www.healthychildren.org/English/tips-tools/healthy-children-podcast/Pages/episode-022-sleep-how-much-do-kids-need-and-how-do-we-help-them-get-it.aspx)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+- [HealthyChildren.org (AAP): healthy sleep habits, including screen-free time before bed](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

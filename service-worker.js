@@ -1,5 +1,5 @@
 // Service worker version
-const CACHE_NAME = 'tinyrests-v6';
+const CACHE_NAME = 'tinyrests-v8';
 
 // Determine the base URL from the service worker's scope
 const getBaseUrl = () => {
@@ -13,13 +13,14 @@ const CRITICAL_RESOURCES = [
   '/index.html',
   '/assets/css/styles.css',
   '/assets/css/bootstrap-custom.css',
-  'https://fonts.googleapis.com/css2?family=Nunito:wght@700&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,()-&font-display=swap'
+  '/assets/fonts/nunito-latin.woff2'
 ];
 
 const NON_CRITICAL_RESOURCES = [
   '/assets/css/install-button.css',
   '/assets/js/script.js',
   '/assets/js/install.js',
+  '/assets/js/analytics-events.js',
   '/assets/js/dropdown-selector.js',
   '/manifest.webmanifest',
   '/assets/favicon/android-chrome-192x192.png',
@@ -138,14 +139,32 @@ self.addEventListener('fetch', (event) => {
         })
         .catch(() => {
           // Fallback to cache if network fails (offline support)
-          return caches.match(event.request);
+          return caches.match(event.request, { ignoreSearch: true });
         })
     );
     return;
   }
   
-  // Cache-first strategy for static assets (CSS, JS, images, fonts)
+  // Network-first for CSS and JavaScript so deploys are not hidden by an old cache.
+  // Cache-first remains appropriate for images and fonts, which change rarely.
   if (isStaticAsset(event.request)) {
+    const isCodeAsset = /\.(css|js)$/i.test(url.pathname);
+    if (isCodeAsset) {
+      event.respondWith(
+        fetch(event.request)
+          .then((fetchResponse) => {
+            const responseToCache = fetchResponse.clone();
+            caches.open(CACHE_NAME)
+              .then((cache) => {
+                cache.put(event.request, responseToCache);
+              });
+            return fetchResponse;
+          })
+          .catch(() => caches.match(event.request, { ignoreSearch: true }))
+      );
+      return;
+    }
+
     event.respondWith(
       caches.match(event.request)
         .then((response) => {
@@ -178,7 +197,7 @@ self.addEventListener('fetch', (event) => {
         return response;
       })
       .catch(() => {
-        return caches.match(event.request);
+        return caches.match(event.request, { ignoreSearch: true });
       })
   );
 });

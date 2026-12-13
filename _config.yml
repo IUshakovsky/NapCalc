@@ -19,15 +19,23 @@
 # in the templates via {{ site.myvariable }}.
 
 title: TinyRests
-author: TinyRests
+title_short: TinyRests
+author:
+  name: "Ivan Ushakovsky"
+  role: "Founder and editor, TinyRests"
+  job_title: "Software Engineer"
+  short_bio: "Software engineer and father of two. TinyRests is an independent project, not medical advice."
+  url: "https://tinyrests.com/about/"
+  github: "https://github.com/IUshakovsky"
 email: salmorejo2024@outlook.com
 description: >- # this means to ignore newlines until "baseurl:"
-  A simple, free online calculator to create the perfect nap schedule for your toddler.
-  Adjust times based on age, wake-up time, and bedtime to get a customized daily nap plan.
+  Free baby and toddler nap schedule calculator with age-based wake windows,
+  printable schedules, calendar downloads, and practical sleep guides.
 baseurl: "" 
 url: "https://tinyrests.com" 
 production_url: https://tinyrests.com
-github_username: napcalc
+google_analytics: G-J3YBQMC1PM
+email_capture_endpoint: "https://formsubmit.co/ajax/salmorejo2024@outlook.com"
 
 # SEO settings
 lang: en_US
@@ -37,23 +45,20 @@ twitter:
 logo: /assets/img/og-image.jpg
 social:
   name: TinyRests
-  links:
-    # - https://twitter.com/tinyrests
-    - https://github.com/napcalc
+  links: []
 webmaster_verifications:
   google: # Add your Google verification code here
   bing: # Add your Bing verification code here
 
 # Build settings
-theme: minima
 markdown: kramdown
 permalink: pretty
 
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
-  - jekyll-sitemap
   - jekyll-paginate-v2
+  - jekyll-redirect-from
+  - jekyll-last-modified-at
 
 # Pagination v2
 pagination:
@@ -65,31 +70,49 @@ pagination:
   sort_field: 'date'
   sort_reverse: true
 
+# Collections
+collections:
+  nap_schedules:
+    output: true
+    permalink: /nap-schedule/:slug/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "nap_schedules"
+    values:
+      layout: "nap_schedule"
+
 # Navigation
 navigation:
   - title: "Calculator"
     url: /
-    icon: "calculate"
+    icon: "calculator"
+  - title: "Age guides"
+    url: /nap-schedule/
+    icon: "clock"
   - title: "Blog"
-    url: /blog
+    url: /blog/
     icon: "article"
 
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
 # the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - scripts/

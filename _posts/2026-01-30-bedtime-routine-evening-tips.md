@@ -1,18 +1,16 @@
 ---
 layout: post
 title: "Beat the Bedtime Blues: A Smooth Evening Routine That Works"
+seo_title: "Toddler Bedtime Routine: A Calm Evening Plan | TinyRests"
 date: 2026-01-30 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [bedtime routine, evening routine, baby sleep, toddler sleep, wake windows]
 excerpt: "Struggling with bedtime battles? Build a calm, consistent evening routine backed by pediatric sleep research—plus simple, step-by-step tips you can start tonight."
 image: "/assets/images/blog/bedtime-routine-tips.jpg"
+image_alt: "A mother reading to children in bed during a calm evening routine"
 ---
 
-# Beat the Bedtime Blues: A Smooth Evening Routine That Works
-
-If the hour before bedtime feels like a marathon with a surprise sprint at the end, you're not alone. Large studies in young children link nightly routines with earlier bedtimes, faster sleep onset, fewer wake-ups, and longer sleep duration. A randomized trial even found benefits emerging within the first few nights.
-
-The good news: a simple, consistent bedtime routine can transform chaotic evenings into calm, predictable nights. Let's build a science-backed plan that eases bedtime battles and sets up better nights—and brighter mornings.
+A bedtime routine works best when it is boring in the right way: same rough order, low light, and a clear ending. Studies in young children associate regular routines with earlier bedtimes, faster settling, fewer night wakings, and longer sleep. Use the age-specific sequence and troubleshooting steps below to build one your family can repeat even on imperfect evenings.
 
 ---
 
@@ -30,7 +28,7 @@ The American Academy of Sleep Medicine describes "bedtime resistance" as a behav
 
 Our bodies run on a 24-hour clock. In the evening, melatonin rises to cue sleep—unless evening light and stimulation get in the way.
 
-Preschoolers are especially sensitive to light at night. Studies show that even relatively dim evening light can suppress melatonin 70–90% and keep it low after lights out. That's why dimming lights and switching to calm activities matters so much in the hour before bed.
+Preschoolers are especially sensitive to light at night. [A 2022 Journal of Pineal Research study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/) found that even relatively dim evening light can suppress melatonin 70–90% and keep it low after lights out. That's why dimming lights and switching to calm activities matters so much in the hour before bed.
 
 **Key facts to keep in mind:**
 
@@ -169,3 +167,13 @@ Small changes compound quickly. Many families see easier bedtimes within a few n
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [Hartstein et al., Journal of Pineal Research (2022): evening light sensitivity in preschool-aged children](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/)
+- [Mindell et al., Sleep (2009): a nightly bedtime routine improved infant and toddler sleep](https://pmc.ncbi.nlm.nih.gov/articles/PMC2675894/)
+- [HealthyChildren.org (AAP): bedtime trouble in toddlers](https://www.healthychildren.org/English/healthy-living/sleep/Pages/bedtime-trouble.aspx)
+- [American Academy of Sleep Medicine: pediatric sleep duration recommendations](https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

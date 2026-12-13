@@ -1,37 +1,55 @@
 ---
-layout: default
+layout: page
+seo_title: "TinyRests Privacy Policy: Analytics, Email and Data"
 title: Privacy Policy
-description: TinyRests Privacy Policy - Our commitment to your privacy. No personal data collection, no cookies, and transparent practices for the toddler nap schedule calculator.
+description: "TinyRests Privacy Policy: what the calculator stores in your browser, how email signups are processed, analytics, local storage, cookies, and affiliate links."
+permalink: /privacy/
+redirect_from:
+  - /privacy.html
+  - /privacy-policy/
+hide_title: true
 ---
 
 <div class="content-page calculator-card">
   <h1 class="page-title">Privacy Policy</h1>
-  
+
   <div class="page-content">
-    <p>Last updated: April 23, 2025</p>
-    
+    <p>Last updated: December 12, 2026</p>
+
     <h2>Overview</h2>
-    <p>TinyRests is committed to protecting your privacy. This Privacy Policy explains how we handle data when you use our nap schedule calculator.</p>
-    
-    <h2>Information We Don't Collect</h2>
-    <p>TinyRests is a simple calculator tool that does not collect, store, or transmit any personal information. All calculations happen directly in your browser.</p>
-    
-    <h2>Local Storage</h2>
-    <p>We use browser local storage only to remember your theme preference (light or dark mode). This information stays on your device and is not transmitted to our servers.</p>
-    
+    <p>TinyRests is a small static website. The nap calculator runs in your browser. This policy explains what stays on your device, what is transmitted when you choose to submit it, and which third-party services are involved.</p>
+
+    <h2>Calculator entries</h2>
+    <p>Age, wake-up time, bedtime, nap count, and nap length are processed locally in your browser to create the schedule. They are not sent to a TinyRests server because TinyRests does not operate an application server.</p>
+    <p>If you use Copy Link or Share, those values are encoded in the page URL so the schedule can reopen in the same state. Anyone you send that URL to can see those values. Do not share a link if you consider the information private.</p>
+
+    <h2>Email signup and contact forms</h2>
+    <p>If you enter your email address or send a message, the submission is processed by <a href="https://formsubmit.co/" target="_blank" rel="noopener">FormSubmit</a> and delivered to TinyRests by email. Depending on the form, the submission may include your email address, message, child age in months, page source, and the generated schedule link.</p>
+    <p>Do not submit medical records, urgent concerns, or information about another person. Email is not a secure channel for sensitive health information.</p>
+
+    <h2>Analytics</h2>
+    <p>TinyRests uses Google Analytics 4 to understand aggregate usage, including page views, calculator completion, printing, sharing, calendar downloads, email signup attempts, outbound source clicks, and affiliate clicks. Analytics loading is delayed until interaction or shortly after page load.</p>
+    <p>Calculator usage events may include age in months, nap count, nap length, page type, and broad timing statistics. They are designed not to include your email address, child name, exact wake-up time, exact bedtime, free-text messages, or other direct identifiers. Query parameters from shared schedule links are removed from the page location sent to analytics. Google may process IP addresses, device information, approximate location, and cookie identifiers under Google's own privacy terms.</p>
+
+    <h2>Local storage and service worker</h2>
+    <p>The site uses browser local storage to remember your light or dark theme preference. The service worker may cache pages and static assets so the site loads faster and remains partially available offline. This information stays in your browser unless you clear site data.</p>
+
     <h2>Cookies</h2>
-    <p>TinyRests does not use cookies to track you or collect any information about your usage patterns.</p>
-    
-    <h2>Shareable URLs</h2>
-    <p>When you use the "Share" or "Copy Link" feature, the URL contains parameters that represent your input values (such as age, wake-up time, and bedtime). These parameters are only used to restore your calculator settings if you or someone you share the link with visits that URL.</p>
-    
-    <h2>Third-Party Services</h2>
-    <p>TinyRests may load common third-party libraries like Bootstrap for styling. These libraries are loaded directly from their CDNs and their usage is subject to their own privacy policies.</p>
-    
-    <h2>Changes to This Policy</h2>
-    <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
-    
-    <h2>Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:salmorejo2024@outlook.com">salmorejo2024@outlook.com</a>.</p>
+    <p>TinyRests itself does not set authentication or advertising cookies. Google Analytics may set cookies or use similar identifiers when loaded. Third-party sites you visit through outbound or affiliate links have their own cookie practices.</p>
+
+    <h2>Affiliate and external links</h2>
+    <p>Some product links may be affiliate links. If you click one, the destination retailer or platform may record the click and use cookies according to its own privacy policy. TinyRests does not receive your payment details.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>Contact and signup emails are kept only as long as needed to operate the site and respond. You can ask for your email address or message to be deleted by writing to <a href="mailto:{{ site.email }}">{{ site.email }}</a> from the same address where practical.</p>
+
+    <h2>Children's privacy</h2>
+    <p>TinyRests is intended for parents and caregivers, not children. The site does not knowingly ask children to submit personal information.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>This policy may be updated when site features change. The current version is always posted on this page.</p>
+
+    <h2>Contact</h2>
+    <p>Privacy questions can be sent to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
   </div>
 </div>

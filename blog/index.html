@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "TinyRests Blog"
-subtitle: "Tips, guides, and insights about toddler sleep"
+seo_title: "Baby & Toddler Sleep Guides and Nap Schedules | TinyRests"
+subtitle: "Practical guides about baby and toddler sleep"
+description: "Evidence-based baby and toddler sleep guides: wake windows, nap transitions, bedtime routines, sleep regressions, and schedules by age."
 permalink: /blog/
 pagination:
   enabled: true
@@ -17,7 +19,15 @@ pagination:
     <div class="blog-post-card calculator-card">
       <div class="post-card-cover">
         {% assign cover_src = post.image | default: site.logo %}
-        <img src="{{ cover_src | relative_url }}" class="post-card-image" alt="{{ post.title }}">
+        {% if post.image %}
+        {% assign cover_stem = post.image | replace: '.jpg', '' %}
+        <picture>
+          <source srcset="{{ cover_stem | append: '-400.webp' | relative_url }} 400w, {{ cover_stem | append: '-800.webp' | relative_url }} 800w" sizes="(max-width: 768px) 100vw, 400px" type="image/webp">
+          <img src="{{ cover_src | relative_url }}" class="post-card-image" alt="{{ post.image_alt | default: post.title | escape }}" width="1200" height="640" loading="lazy" decoding="async">
+        </picture>
+        {% else %}
+        <img src="{{ cover_src | relative_url }}" class="post-card-image" alt="{{ post.image_alt | default: post.title | escape }}" width="1200" height="640" loading="lazy" decoding="async">
+        {% endif %}
       </div>
       <div class="post-card-body">
         <h2 class="post-card-title">
@@ -27,12 +37,12 @@ pagination:
         </h2>
         
         <div class="post-card-meta">
-          <span class="material-symbols-rounded">calendar_today</span>
+          {% include icon.html name='calendar' %}
           <time datetime="{{ post.date | date_to_xmlschema }}">
             {{ post.date | date: "%B %d, %Y" }}
           </time>
           {% if post.author %}
-          <span class="material-symbols-rounded">person</span>
+          {% include icon.html name='person' %}
           {{ post.author }}
           {% endif %}
         </div>
@@ -49,9 +59,9 @@ pagination:
         </div>
         {% endif %}
 
-        <a href="{{ post.url | relative_url }}" class="btn btn-outline read-more-btn">
+        <a href="{{ post.url | relative_url }}" class="btn btn-outline read-more-btn" data-ga-event="blog_read_more_clicked" data-ga-params='{"post_slug":"{{ post.slug }}"}'>
           Read More
-          <span class="material-symbols-rounded">arrow_forward</span>
+          {% include icon.html name='arrow_forward' %}
         </a>
       </div>
     </div>
@@ -60,7 +70,7 @@ pagination:
     <!-- No Posts Message -->
     <div class="calculator-card no-posts-card">
       <div class="no-posts-content">
-        <span class="material-symbols-rounded no-posts-icon">bedtime</span>
+        {% include icon.html name='bedtime' class='no-posts-icon' %}
         <h3>No blog posts yet</h3>
         <p>Check back soon for sleep tips and toddler nap guides!</p>
       </div>
@@ -98,7 +108,7 @@ pagination:
           </li>
         {% else %}
           <li class="page-item">
-            <a class="page-link" href="/blog/page/{{ page }}/">{{ page }}</a>
+            <a class="page-link" href="{{ '/blog/page/' | append: page | append: '/' | relative_url }}">{{ page }}</a>
           </li>
         {% endif %}
       {% endfor %}
@@ -120,6 +130,8 @@ pagination:
     </ul>
   </nav>
   {% endif %}
+
+  {% include age-guide-links.html source="blog_index" %}
 </div>
 
 <style>

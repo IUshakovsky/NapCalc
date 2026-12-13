@@ -1,100 +1,113 @@
 ---
 layout: default
-title: "TinyRests: Nap Schedule & Wake Window Calculator for Toddlers"
-description: "Create the perfect nap schedule with optimal wake windows for your toddler. Our free calculator provides personalized schedules based on age and sleep patterns."
+seo_title: "Baby Nap Schedule & Wake Window Calculator | TinyRests"
+title: "Baby and Toddler Nap Schedule Calculator"
+description: "Create a baby or toddler nap schedule from wake-up time, bedtime, age, and wake windows. Print it, copy a private link, or download it to your calendar."
 ---
 
-<section class="calculator-card">
-  <h1 class="title">Nap Schedule Calculator for Toddlers</h1>
+<section class="hero-intro">
+  <h1 class="title">Baby and Toddler Nap Schedule Calculator</h1>
+  <p class="hero-subtitle">Enter your child's age, wake-up time, and bedtime. Get a printable nap schedule you can share or add to your calendar.</p>
+</section>
 
-  <form id="napForm">
-    <div class="mb-3">
-      <label class="form-label">Toddler's Age</label>
-      <div class="dropdown age-dropdown">
-        <button class="btn dropdown-toggle w-100" type="button" id="ageDropdownButton" aria-expanded="false">
-          <span id="selectedAgeText">Select age range</span>
-        </button>
-        <ul class="dropdown-menu w-100" aria-labelledby="ageDropdownButton">
-          <li><a class="dropdown-item" href="#" data-value="">Select age range</a></li>
-          <li><a class="dropdown-item" href="#" data-value="3">0–3 months</a></li>
-          <li><a class="dropdown-item" href="#" data-value="6">4–8 months</a></li>
-          <li><a class="dropdown-item" href="#" data-value="9">9–12 months</a></li>
-          <li><a class="dropdown-item" href="#" data-value="15">13–17 months</a></li>
-          <li><a class="dropdown-item" href="#" data-value="18">18–24 months</a></li>
-          <li><a class="dropdown-item" href="#" data-value="30">25–30 months</a></li>
-          <li><a class="dropdown-item" href="#" data-value="36">31–36 months</a></li>
-        </ul>
-        <!-- Hidden input for form submission -->
-        <input type="hidden" name="age" id="age" required>   
-      </div>
+<section class="calculator-card calculator-tool" id="calculator" aria-labelledby="calculator-heading">
+  <h2 id="calculator-heading" class="visually-hidden">Nap schedule calculator</h2>
+  {% include nap-calculator.html %}
+</section>
+
+<section class="home-section evidence-note">
+  <h2>Built around sleep duration guidance you can check</h2>
+  <p>Wake windows vary from child to child, but total sleep targets should not be guesswork. TinyRests uses the age bands published by the <a href="https://sleepeducation.org/how-much-sleep-children-need/" target="_blank" rel="noopener">American Academy of Sleep Medicine</a>, the <a href="https://www.cdc.gov/sleep/about/" target="_blank" rel="noopener">CDC's sleep duration table</a>, and safe-sleep guidance from the <a href="https://safetosleep.nichd.nih.gov/" target="_blank" rel="noopener">NICHD Safe to Sleep program</a> as reference points.</p>
+  <p>The schedule is a starting point. If your child regularly falls asleep exhausted, takes very short naps, snores, or seems uncomfortable in sleep, adjust the plan and discuss persistent concerns with your pediatrician.</p>
+</section>
+
+{% include age-guide-links.html source="home" %}
+
+<section class="home-section how-it-works">
+  <h2>How the calculator works</h2>
+  <div class="steps-grid">
+    <div class="step-card">
+      <span class="step-number">1</span>
+      <h3>Start with the real day</h3>
+      <p>Use today's actual wake-up time, not the time you wish the day had started. Then choose the bedtime you want to protect.</p>
     </div>
-
-    <div class="mb-3">
-      <label for="wakeTime" class="form-label">Wake-up Time</label>
-      <input type="time" id="wakeTime" class="form-control" required/>
+    <div class="step-card">
+      <span class="step-number">2</span>
+      <h3>Space awake time sensibly</h3>
+      <p>The calculator divides the available day into wake windows based on age. You can override nap count or average nap length when your child does not fit the default.</p>
     </div>
-
-    <div class="mb-3">
-      <label for="bedTime" class="form-label">Desired Bedtime</label>
-      <input type="time" id="bedTime" class="form-control" required/>
+    <div class="step-card">
+      <span class="step-number">3</span>
+      <h3>Use it where parents need it</h3>
+      <p>Print the schedule for the fridge, copy a link for a caregiver, or download the naps as calendar events for the day.</p>
     </div>
+  </div>
+</section>
 
-    <div class="mb-3">
-      <label for="napCount" class="form-label">Preferred Number of Naps (optional)</label>
-      <input type="number" id="napCount" class="form-control" min="1" max="4" placeholder="Leave blank for auto"/>
-    </div>
+<section class="home-section safety-note">
+  <h2>A note about safe sleep</h2>
+  <p>For babies under 12 months, schedule planning never overrides safe sleep. The <a href="https://safetosleep.nichd.nih.gov/reduce-risk/reduce" target="_blank" rel="noopener">NICHD recommends back sleeping for every sleep</a>, a firm flat level surface, and an empty sleep area without loose blankets, pillows, bumpers, or toys.</p>
+</section>
 
-    <div class="mb-3">
-      <label for="napLength" class="form-label">Average Nap Length (minutes, optional)</label>
-      <input type="number" id="napLength" class="form-control" min="20" max="180" placeholder="e.g., 90"/>
-    </div>
 
-    <button type="submit" class="btn btn-primary w-100">Calculate Nap Schedule</button>
-  </form>
-
-  <div id="output" class="output-box d-none mt-4"></div>
+<section class="home-section related-guides">
+  <h2>Practical sleep guides behind the calculator</h2>
+  <div class="steps-grid">
+    <a class="step-card guide-card" href="{{ '/2025/12/25/wake-windows-baby-sleep/' | relative_url }}" data-ga-event="home_guide_clicked" data-ga-params='{"guide":"wake-windows"}'>
+      <h3>Wake windows by age</h3>
+      <p>How long babies can stay awake, how the ranges change, and when to adjust them.</p>
+    </a>
+    <a class="step-card guide-card" href="{{ '/2026/01/13/nap-transitions-toddlers/' | relative_url }}" data-ga-event="home_guide_clicked" data-ga-params='{"guide":"nap-transitions"}'>
+      <h3>Nap transition timing</h3>
+      <p>Readiness signs, pacing examples, and ways to protect nighttime sleep during a nap drop.</p>
+    </a>
+    <a class="step-card guide-card" href="{{ '/2026/03/13/bedtime-routine-babies-toddlers/' | relative_url }}" data-ga-event="home_guide_clicked" data-ga-params='{"guide":"bedtime-routine"}'>
+      <h3>Bedtime routines that work</h3>
+      <p>Age-based routine examples grounded in pediatric sleep research.</p>
+    </a>
+  </div>
 </section>
 
 <section class="faq-section">
   <h2>Frequently Asked Questions</h2>
-  <div class="faq-item">
-    <div class="faq-question">How is the nap schedule calculated?</div>
-    <div class="faq-answer">We calculate age-appropriate <a href="#wake-window">wake windows</a> and suggest nap durations to help spread naps evenly between wake-up and bedtime. Our calculator respects your <a href="{{ '/privacy.html' | relative_url }}" class="privacy-link">privacy</a> and does not store any data.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">What is a wake window?</div>
-    <div class="faq-answer" id="wake-window">A wake window is the period a child can be awake before needing to sleep again. It helps avoid overtiredness and supports better sleep. The calculator above automatically suggests appropriate wake windows based on your child's age.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">Do all babies follow the same schedule?</div>
-    <div class="faq-answer">No, every baby is different. Our calculator gives general guidance, but it's okay to adjust based on your child's behavior and needs.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">Can I use this calculator daily?</div>
-    <div class="faq-answer">Yes! You can use it every day, especially when your toddler's sleep patterns are changing or if you want to try a new schedule. TinyRests is accessible anytime and is covered by our <a href="{{ '/terms.html' | relative_url }}">terms of service</a>.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">What if my baby wakes up earlier than planned?</div>
-    <div class="faq-answer">It's common. You can adjust the schedule by shortening the wake window slightly, or shift the entire schedule accordingly.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">How do I transition my child from two naps to one?</div>
-    <div class="faq-answer">Gradually shift to a later morning nap, extending the first wake window. When your child can comfortably stay awake for about 5 hours, they may be ready for one nap. The transition usually happens between 15-18 months.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">Why is my toddler fighting naps?</div>
-    <div class="faq-answer">This could be due to several factors: inappropriate timing (too early or late), developmental milestones, separation anxiety, or readiness to drop a nap. Try adjusting <a href="#wake-window" class="internal-link">wake windows</a> using our calculator above.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">How long should my baby's naps be?</div>
-    <div class="faq-answer">Ideally, naps should be at least 45 minutes to complete one sleep cycle. For babies 4+ months, aim for 1-2 hour naps. Younger babies may have shorter, more frequent naps.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">Should I wake my baby from a nap?</div>
-    <div class="faq-answer">Generally, it's best to let babies wake naturally. However, if long naps interfere with bedtime or other naps, it might be reasonable to wake them. Our calculator helps balance nap duration with overall sleep needs.</div>
-  </div>
-  <div class="faq-item">
-    <div class="faq-question">Does the calculator account for night sleep?</div>
-    <div class="faq-answer">The calculator focuses on daytime nap scheduling, using wake-up time and bedtime as anchors. Most children need 10-12 hours of night sleep, which this schedule helps support by preventing overtiredness during the day. <a href="#" onclick="document.getElementById('napForm').scrollIntoView({behavior: 'smooth'}); return false;">Try the calculator now</a> to find the optimal schedule for your child.</div>
-  </div>
+  <details class="faq-item">
+    <summary class="faq-question">How is the nap schedule calculated?</summary>
+    <div class="faq-answer">The calculator uses age-based <strong>wake windows</strong> and nap lengths, then spaces sleep periods between wake-up time and bedtime. It is a planning tool, not a medical assessment.</div>
+  </details>
+  <details class="faq-item" id="wake-window">
+    <summary class="faq-question">What is a wake window?</summary>
+    <div class="faq-answer">A wake window is the amount of time a child can comfortably stay awake before needing sleep again. Young babies tolerate short windows; toddlers can usually stay awake much longer.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">Do all babies follow the same schedule?</summary>
+    <div class="faq-answer">No. Use the result as a starting point, then adjust for your child's sleepy cues, nap quality, night sleep, feeding needs, and development.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">Can I use this calculator daily?</summary>
+    <div class="faq-answer">Yes. It is most useful when wake time, bedtime, nap count, or nap length changes. You can also create separate versions for home and childcare.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">What if my baby wakes up earlier than planned?</summary>
+    <div class="faq-answer">Shift the schedule earlier or shorten the first wake window slightly instead of stretching your child to the original nap time. An overtired first stretch often affects the whole day.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">How do I transition my child from two naps to one?</summary>
+    <div class="faq-answer">Move the morning nap later in small increments and lengthen the first wake window gradually. Many children make this transition between 15 and 18 months. The <a href="{{ '/nap-schedule/15-month-old/' | relative_url }}">15-month-old</a> and <a href="{{ '/nap-schedule/18-month-old/' | relative_url }}">18-month-old guides</a> show example days.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">Why is my toddler fighting naps?</summary>
+    <div class="faq-answer">Common causes include a nap timed too early or too late, developmental changes, separation anxiety, or readiness to drop a nap. Compare a few days of sleep notes before changing everything at once.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">How long should my baby's naps be?</summary>
+    <div class="faq-answer">Many babies do best with naps of at least one sleep cycle, usually 45 minutes or longer. Younger babies often take shorter naps, and one short nap does not mean the day is ruined.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">Should I wake my baby from a nap?</summary>
+    <div class="faq-answer">Sometimes. Waking from a long or late nap can protect the next nap or bedtime when the overall schedule is drifting.</div>
+  </details>
+  <details class="faq-item">
+    <summary class="faq-question">Does the calculator account for night sleep?</summary>
+    <div class="faq-answer">It uses wake-up time and bedtime as anchors for daytime sleep. The <a href="https://www.cdc.gov/sleep/about/" target="_blank" rel="noopener">CDC sleep duration table</a> recommends about 11–14 hours in 24 hours for children ages 1–2, including naps.</div>
+  </details>
 </section>

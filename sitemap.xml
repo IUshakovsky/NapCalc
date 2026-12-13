@@ -1,21 +1,29 @@
+---
+layout: null
+permalink: /sitemap.xml
+sitemap: false
+---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- assign static_pages = site.pages | where_exp: "item", "item.sitemap != false" -%}
+{%- for item in static_pages -%}
+  {%- unless item.noindex or item.url contains '/page/' or item.url == '/404.html' or item.url contains '.xml' or item.url contains '.json' or item.url contains '.webmanifest' %}
 <url>
-<loc>https://tinyrests.com/</loc>
-<lastmod>2025-05-04T23:22:30+03:00</lastmod>
-<changefreq>weekly</changefreq>
-<priority>1.0</priority>
+  <loc>{{ item.url | replace: 'index.html', '' | absolute_url }}</loc>
+  <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
 </url>
+  {% endunless -%}
+{%- endfor -%}
+{%- for item in site.nap_schedules %}
 <url>
-<loc>https://tinyrests.com/privacy.html</loc>
-<lastmod>2025-05-04T23:22:30+03:00</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
+  <loc>{{ item.url | absolute_url }}</loc>
+  <lastmod>{{ item.last_modified_at | default: item.date | default: site.time | date_to_xmlschema }}</lastmod>
 </url>
+{% endfor -%}
+{%- for item in site.posts %}
 <url>
-<loc>https://tinyrests.com/terms.html</loc>
-<lastmod>2025-05-04T23:22:30+03:00</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.7</priority>
+  <loc>{{ item.url | absolute_url }}</loc>
+  <lastmod>{{ item.last_modified_at | default: item.date | date_to_xmlschema }}</lastmod>
 </url>
+{% endfor -%}
 </urlset>

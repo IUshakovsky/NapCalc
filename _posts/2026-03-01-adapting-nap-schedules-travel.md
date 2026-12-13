@@ -1,20 +1,16 @@
 ---
 layout: post
 title: "Adapting Baby Nap Schedules for Travel and Time Zones"
+seo_title: "Baby Nap Schedule Travel and Time Zone Guide | TinyRests"
 date: 2026-03-01 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [nap schedules travel, baby sleep, jet lag, wake windows, circadian rhythm]
 excerpt: "Travel doesn't have to wreck your baby's naps. Learn evidence-based ways to adapt schedules across time zones, manage jet lag, and protect total sleep."
 image: "/assets/images/blog/adapting-nap-schedules-travel.jpg"
+image_alt: "A parent pushing a baby stroller along a seaside promenade while traveling"
 ---
 
-# Adapting Baby Nap Schedules for Travel and Time Zones
-
-Your baby finally has a rhythm—then you book a flight. Suddenly, three time zones threaten to unravel weeks of hard-won nap progress. Sound familiar?
-
-Here's what most parents don't realize: jet lag is actually harder on little ones than on adults. Babies and toddlers need 11–16 hours of total sleep per day, so even small timing shifts can cascade into cranky mornings and midnight parties.
-
-The good news? With a few science-backed moves before, during, and after travel, you can protect that total sleep and keep nights on track. This guide shows you how to use light like a dimmer switch, time "rescue naps" like a pro, and set realistic expectations so your trip stays joyful.
+Time-zone travel compresses two problems into one trip: the body clock shifts slowly, while meals, naps, flights, and bedtime shift immediately. Babies and toddlers usually cope best when light exposure and anchor sleep are adjusted gradually rather than forced onto the new schedule in a single day. The timelines below cover short trips, long-haul travel, rescue naps, and when it is reasonable to keep home time instead.
 
 ---
 
@@ -188,3 +184,12 @@ Want age-appropriate wake windows and nap timing at a glance? [Try TinyRests]({{
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [HealthyChildren.org (AAP): pediatrician discussion of sleep needs and wake windows](https://www.healthychildren.org/English/tips-tools/healthy-children-podcast/Pages/episode-022-sleep-how-much-do-kids-need-and-how-do-we-help-them-get-it.aspx)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+- [HealthyChildren.org (AAP): healthy sleep habits for children](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

@@ -1,20 +1,16 @@
 ---
 layout: post
 title: "Fixing Fussy Sleep: Identify and Address Sleep Regressions"
+seo_title: "Sleep Regressions: Signs, Causes, and What to Do | TinyRests"
 date: 2026-02-08 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [sleep regressions, baby sleep, wake windows, naps, toddler sleep]
 excerpt: "Sleep regressions can hit at 4, 8–10, 12, 18, and 24 months. Learn the science behind them, how to spot the signs, and practical steps to get your baby or toddler back on track—without guesswork."
 image: "/assets/images/blog/fixing-fussy-sleep-regressions.jpg"
+image_alt: "A nursery mobile hanging beside a bright window in a baby room"
 ---
 
-# Fixing Fussy Sleep: Identify and Address Sleep Regressions
-
-Your great sleeper suddenly fights bedtime, pops up at 3 a.m., or boycotts naps. You do everything "right," yet sleep unravels overnight.
-
-That cliff you just hit has a name: a sleep regression. The good news? Most sleep regressions are temporary and tied to normal development. With a little science and a consistent plan, you can stabilize nights and protect naps while your child's brain and body level up.
-
-In this guide, we'll explain what causes sleep regressions, how to recognize common ages, and give you research-informed steps to reset—plus when to call your pediatrician.
+A sudden run of short naps, bedtime protests, or 2 a.m. wake-ups can look like a regression, but schedule mismatch, illness, travel, and nap transitions can produce the same pattern. Before changing everything, identify the most likely trigger and choose the smallest response that protects sleep. The age-by-age action plan below separates true developmental disruptions from routine problems and gives a practical path back to steadier nights.
 
 ---
 
@@ -205,3 +201,12 @@ Stabilize your routine, match wake windows to your child's current capacity, pro
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [NICHD Safe to Sleep: ways to reduce baby’s risk](https://safetosleep.nichd.nih.gov/reduce-risk/reduce)
+- [NICHD Safe to Sleep: safe sleep environment](https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

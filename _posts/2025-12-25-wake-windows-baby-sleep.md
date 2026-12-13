@@ -1,18 +1,16 @@
 ---
 layout: post
 title: "Understanding Wake Windows: The Key to Better Baby Sleep"
+seo_title: "Wake Windows for Babies: Better Naps by Age | TinyRests"
 date: 2025-12-25 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [wake-windows, baby-sleep, naps, infant-sleep]
 excerpt: "Wake windows explain why naps succeed (or fail). Learn age-appropriate wake windows, the science behind them, and 7 practical tips to improve your baby's naps."
 image: "/assets/images/blog/wake-windows-baby-sleep.jpg"
+image_alt: "A crib beneath a moonlit sunset sky illustrating baby wake windows"
 ---
 
-# Understanding Wake Windows: The Key to Better Baby Sleep
-
-Your baby naps beautifully one day, then fights sleep the next. The missing piece? **Timing.** Wake windows—the time your baby can handle being awake—determine whether naps succeed or fail.
-
-This guide covers age-appropriate wake windows, the biology behind them, and seven strategies to improve your baby's sleep.
+One day a 70-minute awake stretch ends in an easy nap; the next day the same stretch produces twenty minutes of crying. Age, time of day, and stimulation all change how long a baby can comfortably stay awake. The wake-window ranges below give you a practical starting point, then show how to adjust them using your baby's behavior instead of treating the clock as a rule.
 
 ---
 
@@ -191,3 +189,12 @@ Start with the age-based ranges in this guide. Observe your baby's sleep cues. M
 Ready to stop guessing about nap timing? [Try TinyRests]({{ '/' | relative_url }}) to find age-appropriate wake windows and nap schedules for your baby's exact age.
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [NICHD Safe to Sleep: ways to reduce baby’s risk](https://safetosleep.nichd.nih.gov/reduce-risk/reduce)
+- [NICHD Safe to Sleep: safe sleep environment](https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

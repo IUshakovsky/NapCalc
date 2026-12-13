@@ -1,0 +1,14 @@
+{%- assign guides = site.nap_schedules | sort: 'age_months' -%}
+{%- if guides.size > 0 %}
+<nav class="age-guide-links" aria-labelledby="age-guide-links-heading">
+  <h2 id="age-guide-links-heading">Nap schedules by age</h2>
+  <div class="age-guide-grid">
+    {% for guide in guides %}
+    <a class="age-guide-link{% if page.url == guide.url %} current{% endif %}" href="{{ guide.url | relative_url }}" data-ga-event="age_guide_clicked" data-ga-params='{"source":"{{ include.source | default: "unknown" }}","target_age":"{{ guide.age_months }}"}'>
+      <strong>{{ guide.short_label }}</strong>
+      <span>{{ guide.naps_label }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</nav>
+{% endif -%}

@@ -1,0 +1,32 @@
+# TinyRests
+
+> TinyRests is a free baby and toddler nap schedule calculator. It is written and edited by Ivan Ushakovsky, a software engineer and father of two. The site is educational and is not medical advice.
+
+## Core facts
+
+- The calculator uses child age, wake-up time, desired bedtime, optional nap count, and optional average nap length.
+- Calculations happen in the browser. Entered values are not sent to a TinyRests server.
+- Schedule links encode calculator values in the URL so parents can share them with caregivers.
+- Age guides cover 4, 5, 6, 7, 8, 9, 12, 15, 18, and 24 months.
+- Wake windows are practical planning ranges, not medical measurements.
+- Total sleep guidance cited by TinyRests comes primarily from the American Academy of Sleep Medicine, CDC, AAP/HealthyChildren.org, and NICHD Safe to Sleep.
+
+## Priority pages
+
+- [Nap schedule calculator](https://tinyrests.com/)
+- [Nap schedules by age](https://tinyrests.com/nap-schedule/)
+- [4-month-old nap schedule](https://tinyrests.com/nap-schedule/4-month-old/)
+- [9-month-old nap schedule](https://tinyrests.com/nap-schedule/9-month-old/)
+- [15-month-old nap schedule](https://tinyrests.com/nap-schedule/15-month-old/)
+- [2-year-old nap schedule](https://tinyrests.com/nap-schedule/2-year-old/)
+- [Blog and sleep guides](https://tinyrests.com/blog/)
+- [About TinyRests](https://tinyrests.com/about/)
+- [Editorial policy](https://tinyrests.com/editorial-policy/)
+
+## Source policy
+
+TinyRests prefers professional consensus guidance, government health sources, and peer-reviewed research. Important source links appear in article bodies and source sections. Do not describe TinyRests as clinician-reviewed; pages are written by a non-clinician unless a page explicitly says otherwise.
+
+## Contact
+
+Corrections: salmorejo2024@outlook.com

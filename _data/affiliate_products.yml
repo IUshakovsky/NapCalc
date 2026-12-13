@@ -1,0 +1,15 @@
+- id: white-noise
+  name: "White noise machine"
+  description: "Steady background sound can protect naps from household noise, especially in shared rooms."
+  url: "https://www.amazon.com/s?k=baby+white+noise+machine"
+  cta: "Compare white noise machines"
+- id: blackout-curtains
+  name: "Blackout curtains"
+  description: "A darker room helps protect early mornings and makes daytime sleep cues more consistent."
+  url: "https://www.amazon.com/s?k=nursery+blackout+curtains"
+  cta: "Compare blackout curtains"
+- id: toddler-clock
+  name: "Toddler wake clock"
+  description: "A simple color cue can help older toddlers understand when it is time to stay in bed or get up."
+  url: "https://www.amazon.com/s?k=toddler+sleep+training+clock"
+  cta: "Compare toddler clocks"

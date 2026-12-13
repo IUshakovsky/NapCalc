@@ -1,0 +1,59 @@
+---
+layout: default
+---
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ '/nap-schedule/' | relative_url }}">Nap schedules by age</a>
+  <span aria-hidden="true">/</span>
+  <span>{{ page.short_label }}</span>
+</nav>
+
+<header class="age-guide-hero">
+  <h1 class="title">{{ page.title }}</h1>
+  <p class="hero-subtitle">{{ page.description }}</p>
+</header>
+
+<div class="age-quick-facts" aria-label="Quick schedule facts">
+  <div class="age-fact"><strong>{{ page.naps_label }}</strong><span>typical naps</span></div>
+  <div class="age-fact"><strong>{{ page.wake_range }}</strong><span>planning wake windows</span></div>
+  <div class="age-fact"><strong>{{ page.sleep_range }}</strong><span>total sleep in 24h</span></div>
+  <div class="age-fact"><strong>{{ page.sample_day }}</strong><span>sample day anchors</span></div>
+</div>
+
+<section class="calculator-card calculator-tool" id="calculator" aria-labelledby="calculator-heading">
+  <h2 id="calculator-heading" class="output-heading">Calculate a personalized nap schedule</h2>
+  {% include nap-calculator.html default_age=page.age_months default_wake=page.default_wake default_bedtime=page.default_bedtime default_naps=page.default_naps default_nap_length=page.default_nap_length auto_calculate=true %}
+</section>
+
+<article class="age-guide-content">
+  {{ content }}
+</article>
+
+{%- assign guides = site.nap_schedules | sort: 'age_months' -%}
+{%- assign current_index = -1 -%}
+{%- for guide in guides -%}
+  {%- if guide.url == page.url -%}
+    {%- assign current_index = forloop.index0 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if current_index >= 0 %}
+<nav class="age-adjacent-links" aria-label="Adjacent age guides">
+  {%- assign prev_index = current_index | minus: 1 -%}
+  {%- assign next_index = current_index | plus: 1 -%}
+  {%- if current_index > 0 %}
+  <a href="{{ guides[prev_index].url | relative_url }}"><strong>Previous age:</strong> {{ guides[prev_index].short_label }}</a>
+  {%- else %}
+  <a href="{{ '/nap-schedule/' | relative_url }}"><strong>Browse:</strong> all schedules by age</a>
+  {%- endif %}
+  {%- if next_index < guides.size %}
+  <a href="{{ guides[next_index].url | relative_url }}"><strong>Next age:</strong> {{ guides[next_index].short_label }}</a>
+  {%- else %}
+  <a href="{{ '/blog/' | relative_url }}"><strong>Keep reading:</strong> toddler sleep guides</a>
+  {%- endif %}
+</nav>
+{% endif -%}
+
+{% include age-guide-links.html source="age_guide" %}
+{% include affiliate-gear.html location="age_guide" %}

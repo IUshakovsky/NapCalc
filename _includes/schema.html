@@ -1,0 +1,148 @@
+{%- assign schema_description = page.description | default: page.excerpt | strip_html | strip_newlines | strip | default: site.description -%}
+{%- assign schema_image = page.image | default: site.logo | absolute_url -%}
+{%- assign canonical_schema_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign person_id = site.url | append: '/#ivan-ushakovsky' -%}
+{%- assign organization_id = site.url | append: '/#organization' -%}
+
+{%- if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": {{ organization_id | jsonify }},
+      "name": {{ site.title_short | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "logo": { "@type": "ImageObject", "url": {{ site.logo | absolute_url | jsonify }} }
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ site.url | append: '/#website' | jsonify }},
+      "name": {{ site.title_short | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "publisher": { "@id": {{ organization_id | jsonify }} },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "TinyRests Nap Schedule Calculator",
+      "url": {{ site.url | jsonify }},
+      "description": {{ schema_description | jsonify }},
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "creator": { "@id": {{ organization_id | jsonify }} }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How is the nap schedule calculated?", "acceptedAnswer": { "@type": "Answer", "text": "The calculator uses age-based wake windows and nap lengths, then spaces sleep periods between wake-up time and bedtime." } },
+    { "@type": "Question", "name": "What is a wake window?", "acceptedAnswer": { "@type": "Answer", "text": "A wake window is the amount of time a child can comfortably stay awake before needing sleep again." } },
+    { "@type": "Question", "name": "Do all babies follow the same schedule?", "acceptedAnswer": { "@type": "Answer", "text": "No. A calculated schedule is a starting point that should be adjusted to the child's cues, naps, night sleep, and development." } },
+    { "@type": "Question", "name": "Can I use this calculator daily?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is useful when wake time, bedtime, nap length, or the number of naps changes." } },
+    { "@type": "Question", "name": "What if my baby wakes up earlier than planned?", "acceptedAnswer": { "@type": "Answer", "text": "Shift the schedule earlier or shorten the first wake window slightly instead of stretching the child to the original nap time." } },
+    { "@type": "Question", "name": "How do I transition my child from two naps to one?", "acceptedAnswer": { "@type": "Answer", "text": "Move the morning nap later in small increments and lengthen the first wake window gradually. Many children make this transition between 15 and 18 months." } },
+    { "@type": "Question", "name": "Why is my toddler fighting naps?", "acceptedAnswer": { "@type": "Answer", "text": "Common causes include a nap timed too early or too late, developmental changes, separation anxiety, or readiness to drop a nap." } },
+    { "@type": "Question", "name": "How long should my baby's naps be?", "acceptedAnswer": { "@type": "Answer", "text": "Many babies do best with naps of at least one sleep cycle, usually 45 minutes or longer, though younger babies often take shorter naps." } },
+    { "@type": "Question", "name": "Should I wake my baby from a nap?", "acceptedAnswer": { "@type": "Answer", "text": "Sometimes. Waking from a long or late nap can protect the next nap or bedtime when the overall schedule is drifting." } },
+    { "@type": "Question", "name": "Does the calculator account for night sleep?", "acceptedAnswer": { "@type": "Answer", "text": "It uses wake-up time and bedtime as anchors for daytime sleep. Most toddlers need roughly 11 to 14 hours of total sleep across 24 hours." } }
+  ]
+}
+</script>
+{%- endif %}
+
+{%- if page.collection == 'posts' or page.collection == 'nap_schedules' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ schema_description | jsonify }},
+  "image": {{ schema_image | jsonify }},
+  "datePublished": {{ page.date | default: site.time | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | default: page.date | default: site.time | date_to_xmlschema | jsonify }},
+  "inLanguage": "en-US",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "@id": {{ person_id | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.author.url | jsonify }},
+    "jobTitle": {{ site.author.job_title | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": {{ organization_id | jsonify }},
+    "name": {{ site.title_short | jsonify }},
+    "url": {{ site.url | jsonify }},
+    "logo": { "@type": "ImageObject", "url": {{ site.logo | absolute_url | jsonify }} }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": {{ canonical_schema_url | jsonify }} }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": {{ site.url | append: '/' | jsonify }} },
+    {%- if page.collection == 'posts' %}
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": {{ '/blog/' | absolute_url | jsonify }} },
+    {%- else %}
+    { "@type": "ListItem", "position": 2, "name": "Nap schedules by age", "item": {{ '/nap-schedule/' | absolute_url | jsonify }} },
+    {%- endif %}
+    { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ canonical_schema_url | jsonify }} }
+  ]
+}
+</script>
+{%- endif %}
+
+{%- if page.url == '/about/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ person_id | jsonify }},
+  "name": {{ site.author.name | jsonify }},
+  "url": {{ site.author.url | jsonify }},
+  "jobTitle": {{ site.author.job_title | jsonify }},
+  "description": {{ site.author.short_bio | jsonify }},
+  "sameAs": [{{ site.author.github | jsonify }}],
+  "knowsAbout": ["Child sleep schedules", "Wake windows", "Web software"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": {{ organization_id | jsonify }},
+  "name": {{ site.title_short | jsonify }},
+  "url": {{ site.url | jsonify }},
+  "logo": { "@type": "ImageObject", "url": {{ site.logo | absolute_url | jsonify }} },
+  "founder": { "@id": {{ person_id | jsonify }} }
+}
+</script>
+{%- endif %}
+
+{%- if page.url == '/nap-schedule/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ page.title | jsonify }},
+  "description": {{ schema_description | jsonify }},
+  "url": {{ canonical_schema_url | jsonify }},
+  "inLanguage": "en-US",
+  "isPartOf": { "@id": {{ site.url | append: '/#website' | jsonify }} },
+  "about": { "@type": "Thing", "name": "Baby and toddler nap schedules" }
+}
+</script>
+{%- endif %}

@@ -1,0 +1,68 @@
+{%- if page.content_group -%}
+  {%- assign content_group = page.content_group -%}
+{%- elsif page.url == '/' -%}
+  {%- assign content_group = 'calculator' -%}
+{%- elsif page.collection == 'nap_schedules' -%}
+  {%- assign content_group = 'age_guide' -%}
+{%- elsif page.url contains '/nap-schedule/' -%}
+  {%- assign content_group = 'age_guide_hub' -%}
+{%- elsif page.collection == 'posts' -%}
+  {%- assign content_group = 'blog_post' -%}
+{%- elsif page.url contains '/blog' -%}
+  {%- assign content_group = 'blog_index' -%}
+{%- elsif page.url == '/404.html' -%}
+  {%- assign content_group = 'not_found' -%}
+{%- else -%}
+  {%- assign content_group = 'info' -%}
+{%- endif -%}
+<script>
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+  window.tinyEventQueue = window.tinyEventQueue || [];
+  window.tinyTrack = window.tinyTrack || function(name, params) {
+    try {
+      if (window.tinyAnalyticsReady) {
+        window.gtag('event', name, params || {});
+      } else {
+        window.tinyEventQueue.push([name, params || {}]);
+      }
+    } catch (e) {}
+  };
+
+  (function() {
+    var loaded = false;
+    function loadAnalytics() {
+      if (loaded) return;
+      loaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}';
+      document.head.appendChild(script);
+      window.gtag('js', new Date());
+      window.gtag('set', { content_group: {{ content_group | jsonify }} });
+      var analyticsPageLocation = new URL(window.location.href);
+      ['age', 'wakeTime', 'bedTime', 'napCount', 'napLength'].forEach(function(param) {
+        analyticsPageLocation.searchParams.delete(param);
+      });
+      window.gtag('config', '{{ site.google_analytics }}', {
+        page_location: analyticsPageLocation.toString()
+      });
+      window.tinyAnalyticsReady = true;
+      window.tinyEventQueue.splice(0).forEach(function(item) {
+        window.gtag('event', item[0], item[1]);
+      });
+    }
+
+    window.tinyLoadAnalytics = loadAnalytics;
+    ['pointerdown', 'keydown', 'scroll'].forEach(function(eventName) {
+      window.addEventListener(eventName, loadAnalytics, { once: true, passive: true });
+    });
+    window.addEventListener('load', function() {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(loadAnalytics, { timeout: 3500 });
+      } else {
+        setTimeout(loadAnalytics, 2500);
+      }
+    });
+  })();
+</script>

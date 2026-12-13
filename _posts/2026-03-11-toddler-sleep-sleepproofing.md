@@ -1,20 +1,16 @@
 ---
 layout: post
-title: "5 Proven Ways to Sleepproof Your Toddler's Nights"
+title: "5 Practical Ways to Sleepproof Your Toddler's Nights"
+seo_title: "5 Ways to Sleepproof Your Toddler's Nights | TinyRests"
 date: 2026-03-11 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [toddler sleep, sleepproofing, bedtime routine, naps, screen time]
 excerpt: "Tired of bedtime battles? Learn five evidence-based strategies to sleepproof your toddler—optimize routines, naps, light, and environment for calm nights."
 image: "/assets/images/blog/sleepproofing-toddler-restful-home.jpg"
+image_alt: "A toddler asleep in bed beside a small clock and night light"
 ---
 
-# 5 Proven Ways to Sleepproof Your Toddler's Nights
-
-Bedtime shouldn't feel like a hostage negotiation.
-
-Yet for millions of parents, every evening dissolves into the same exhausting loop: one more book, one more sip of water, one more trip to the bathroom. Between new milestones, fierce opinions, and shifting nap needs, toddler sleep can feel wildly unpredictable.
-
-Here's the good news: small, science-backed tweaks can transform the chaos into consistency. In this guide you'll learn five simple strategies to "sleepproof" your home—so your toddler falls asleep faster, stays asleep longer, and wakes up happier.
+Many bedtime problems persist because the environment quietly rewards staying awake: bright rooms, stimulating toys, inconsistent responses, or a bed that appears only at the end of a long negotiation. Sleepproofing means changing those conditions before the protest begins. The five adjustments below cover the bedroom, the schedule, the routine, and the parental response pattern.
 
 ---
 
@@ -33,7 +29,7 @@ So what makes it tricky? Rapid development, shifting nap structure, big feelings
 Think of toddler sleep as a seesaw balanced by two forces:
 
 - **Homeostatic sleep drive.** The longer your child is awake, the stronger the pressure to sleep. Well-timed naps balance this drive without draining it. Observational research shows that when naps run late, night sleep tends to shrink.
-- **Circadian rhythm.** The internal 24-hour clock set by light and dark. Evening light—especially bright or blue-enriched—can delay melatonin release and push sleep later. A 2022 University of Colorado study found that even modest evening light suppresses melatonin in preschoolers.
+- **Circadian rhythm.** The internal 24-hour clock set by light and dark. Evening light—especially bright or blue-enriched—can delay melatonin release and push sleep later. [A 2022 University of Colorado study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/) found that even modest evening light suppresses melatonin in preschoolers.
 
 Two more science-supported levers:
 
@@ -149,3 +145,13 @@ Ready to dial in your toddler's nap timing? [Calculate wake windows]({{ '/' | re
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [Hartstein et al., Journal of Pineal Research (2022): evening light sensitivity in preschool-aged children](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/)
+- [NICHD Safe to Sleep: safe sleep environment](https://safetosleep.nichd.nih.gov/reduce-risk/safe-sleep-environment)
+- [Hugh et al., Pediatrics (2014): infant sleep machines and hazardous sound pressure levels](https://pubmed.ncbi.nlm.nih.gov/24590753/)
+- [HealthyChildren.org (AAP): healthy sleep habits for children](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

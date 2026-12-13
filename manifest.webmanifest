@@ -4,11 +4,11 @@ layout: none
 {
   "name": "TinyRests - Nap Schedule Calculator",
   "short_name": "TinyRests",
-  "description": "Free calculator for optimal toddler nap schedules based on age and wake windows.",
+  "description": "Free baby and toddler nap schedule calculator with printable schedules, wake windows, and calendar downloads.",
   "start_url": "{{ site.baseurl }}/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#8b5cf6",
+  "theme_color": "#7c3aed",
   "icons": [
     {
       "src": "{{ site.baseurl }}/assets/favicon/android-chrome-192x192.png",

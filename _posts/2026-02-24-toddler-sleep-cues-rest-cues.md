@@ -1,20 +1,16 @@
 ---
 layout: post
 title: "Sleepy Signals: Decoding Your Toddler's Rest Cues"
+seo_title: "Toddler Sleep Cues: Early and Late Tired Signs | TinyRests"
 date: 2026-02-24 03:00:00 +0000
-author: "TinyRests Team"
+author: "Ivan Ushakovsky"
 tags: [toddler sleep cues, toddler sleep, nap schedule, wake windows, overtired toddler]
 excerpt: "Learn the early and late sleep cues toddlers show, how circadian rhythms and light affect bedtime, and practical steps to prevent overtiredness."
 image: "/assets/images/blog/toddler-sleep-cues-sleepy-signals.jpg"
+image_alt: "A toddler stretching awake on a bed in morning light"
 ---
 
-# Sleepy Signals: Decoding Your Toddler's Rest Cues
-
-Your toddler was rubbing her eyes two minutes ago. Now she's doing laps around the couch like she's training for the Olympics.
-
-Sound familiar? That whiplash from sleepy to wired is one of the most confusing parts of toddler parenting. The truth is, your child was giving you a clear signal—you just had a narrow window to catch it.
-
-In this guide, we'll translate your child's most common sleepy signals, explain how biology and light shape their rhythms, and give you simple, science-backed steps to catch the "sweet spot" for naps and nights—without rigid rules.
+A child can move from quiet eye-rubbing to frantic play in minutes. That second wind often means the easiest settling window was missed, although bright light, noise, or a nap mismatch can create the same appearance. Use the cue ladder and age-based timing guidance below to decide when to act on behavior and when the clock is the better signal.
 
 ---
 
@@ -32,7 +28,7 @@ The CDC also notes that too little sleep in early childhood is common and varies
 
 Your toddler's sleepy signals are the outward signs of powerful internal systems working together.
 
-**The circadian clock** acts as your child's 24-hour body clock. Evening light—especially blue-rich light from LEDs and screens—can suppress melatonin and delay that natural "sleepy" rise. A 2022 study published in the *Journal of Pineal Research* found preschoolers are particularly sensitive to light exposure in the hour before bedtime.
+**The circadian clock** acts as your child's 24-hour body clock. Evening light—especially blue-rich light from LEDs and screens—can suppress melatonin and delay that natural "sleepy" rise. [A 2022 study published in the Journal of Pineal Research](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/) found preschoolers are particularly sensitive to light exposure in the hour before bedtime.
 
 **Sleep pressure** builds the longer your toddler has been awake. Well-timed naps lower that pressure so bedtime doesn't arrive with a wired, overtired child.
 
@@ -205,3 +201,13 @@ Ready to find the right nap timing for your toddler's age? [Try TinyRests]({{ '/
 ---
 
 **Medical Disclaimer**: This article is for informational purposes only and does not constitute medical advice. Always consult with your pediatrician or healthcare provider about your child's sleep patterns and any concerns about their development or health.
+
+## Sources and further reading
+
+- [Hartstein et al., Journal of Pineal Research (2022): evening light sensitivity in preschool-aged children](https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063/)
+- [HealthyChildren.org (AAP): pediatrician discussion of sleep needs and wake windows](https://www.healthychildren.org/English/tips-tools/healthy-children-podcast/Pages/episode-022-sleep-how-much-do-kids-need-and-how-do-we-help-them-get-it.aspx)
+- [American Academy of Sleep Medicine: how much sleep children need](https://sleepeducation.org/how-much-sleep-children-need/)
+- [CDC: recommended sleep hours by age](https://www.cdc.gov/sleep/about/)
+- [HealthyChildren.org (AAP): healthy sleep habits, including screen-free time before bed](https://www.healthychildren.org/english/healthy-living/sleep/pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
+
+*TinyRests is educational and is not a substitute for advice from your child's pediatrician or another qualified clinician.*

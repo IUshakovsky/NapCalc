@@ -3,11 +3,24 @@ layout: default
 ---
 
 <article class="blog-post">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ '/blog/' | relative_url }}">Blog</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title | truncate: 48 }}</span>
+  </nav>
+
   <section class="calculator-card post-header-card">
     <h1 class="title">{{ page.title }}</h1>
     <p class="post-meta text-center">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time>
-      {% if page.author %} • By {{ page.author }}{% endif %}
+      <span>By <a href="{{ '/about/' | relative_url }}">{{ page.author | default: site.author.name }}</a></span>
+      <span aria-hidden="true">•</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">Published {{ page.date | date: "%B %d, %Y" }}</time>
+      {% if page.last_modified_at and page.last_modified_at != page.date %}
+      <span aria-hidden="true">•</span>
+      <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">Updated {{ page.last_modified_at | date: "%B %d, %Y" }}</time>
+      {% endif %}
     </p>
     {% if page.tags %}
     <div class="post-tags text-center">
@@ -16,23 +29,35 @@ layout: default
       {% endfor %}
     </div>
     {% endif %}
+    <p class="editorial-note">{{ site.author.name }} is a software engineer and father of two, not a clinician. Articles are compiled from named pediatric sleep guidance and research; use them as education, not medical advice.</p>
   </section>
 
   <section class="calculator-card post-content-card">
     {% if page.image %}
-    <img src="{{ page.image | relative_url }}" class="post-featured-image" alt="{{ page.title }}">
+    {% assign image_stem = page.image | replace: '.jpg', '' %}
+    {% assign webp_image = image_stem | append: '.webp' %}
+    {% assign webp_image_800 = image_stem | append: '-800.webp' %}
+    {% assign webp_image_400 = image_stem | append: '-400.webp' %}
+    <picture>
+      <source srcset="{{ webp_image_400 | relative_url }} 400w, {{ webp_image_800 | relative_url }} 800w, {{ webp_image | relative_url }} 1200w" sizes="(max-width: 768px) 100vw, 900px" type="image/webp">
+      <img src="{{ page.image | relative_url }}" class="post-featured-image" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="640" loading="eager" decoding="async">
+    </picture>
     {% endif %}
     <div class="blog-content">
       {{ content }}
     </div>
   </section>
 
+  {% include calculator-cta.html %}
+  {% include age-guide-links.html source="post" %}
+  {% include affiliate-gear.html location="post" %}
+
   <!-- Previous/Next Post Navigation + Share -->
   <div class="post-navigation">
     <div class="nav-prev">
       {% if page.previous.url %}
       <a href="{{ page.previous.url | relative_url }}" class="btn btn-outline">
-        <span class="material-symbols-rounded">arrow_back</span>
+        {% include icon.html name='arrow_back' %}
         <span class="nav-text">{{ page.previous.title | truncate: 30 }}</span>
       </a>
       {% endif %}
@@ -42,39 +67,21 @@ layout: default
          data-share-text="{{ page.description | default: page.excerpt | strip_html | truncate: 150 | escape }}"
          data-share-url="{{ page.url | absolute_url }}">
       <button id="share-native" class="btn btn-outline share-trigger d-none" type="button">
-        <span class="material-symbols-rounded">share</span>
+        {% include icon.html name='share' %}
         <span>Share</span>
       </button>
 
       <details id="share-fallback" class="share-fallback d-none">
-        <summary class="btn btn-outline share-trigger" role="button">
-          <span class="material-symbols-rounded">share</span>
+        <summary class="btn btn-outline share-trigger">
+          {% include icon.html name='share' %}
           <span>Share</span>
         </summary>
         <ul class="share-menu-list">
-          <li>
-            <a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url | url_encode }}&text={{ page.title | url_encode }}" target="_blank" rel="noopener">
-              Twitter / X
-            </a>
-          </li>
-          <li>
-            <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">
-              Facebook
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">
-              LinkedIn
-            </a>
-          </li>
-          <li>
-            <a href="mailto:?subject={{ page.title | url_encode }}&body={{ page.url | absolute_url | url_encode }}">
-              Email
-            </a>
-          </li>
-          <li>
-            <button type="button" class="share-copy-btn" data-url="{{ page.url | absolute_url }}">Copy link</button>
-          </li>
+          <li><a href="https://twitter.com/intent/tweet?url={{ page.url | absolute_url | url_encode }}&text={{ page.title | url_encode }}" target="_blank" rel="noopener">Twitter / X</a></li>
+          <li><a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:?subject={{ page.title | url_encode }}&body={{ page.url | absolute_url | url_encode }}">Email</a></li>
+          <li><button type="button" class="share-copy-btn" data-url="{{ page.url | absolute_url }}">Copy link</button></li>
         </ul>
       </details>
     </div>
@@ -82,7 +89,7 @@ layout: default
       {% if page.next.url %}
       <a href="{{ page.next.url | relative_url }}" class="btn btn-outline">
         <span class="nav-text">{{ page.next.title | truncate: 30 }}</span>
-        <span class="material-symbols-rounded">arrow_forward</span>
+        {% include icon.html name='arrow_forward' %}
       </a>
       {% endif %}
     </div>
@@ -105,7 +112,9 @@ layout: default
       if (navigator.share && nativeBtn) {
         nativeBtn.classList.remove('d-none');
         nativeBtn.addEventListener('click', function () {
-          navigator.share(shareData).catch(function () {});
+          navigator.share(shareData).then(function () {
+            if (window.tinyTrack) window.tinyTrack('article_shared', { method: 'native', post_slug: document.body.dataset.postSlug || '' });
+          }).catch(function () {});
         });
       } else if (fallback) {
         fallback.classList.remove('d-none');
@@ -120,7 +129,8 @@ layout: default
 
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(url).then(function () {
-            copyBtn.textContent = 'Link copied!';
+            copyBtn.textContent = 'Link copied';
+            if (window.tinyTrack) window.tinyTrack('article_shared', { method: 'copy_link', post_slug: document.body.dataset.postSlug || '' });
             setTimeout(function () { copyBtn.textContent = 'Copy link'; }, 2000);
           });
         } else {
@@ -132,8 +142,8 @@ layout: default
 
   <!-- Back to Blog -->
   <div class="text-center back-to-blog">
-    <a href="{{ '/blog' | relative_url }}" class="btn btn-primary">
-      <span class="material-symbols-rounded">list</span>
+    <a href="{{ '/blog/' | relative_url }}" class="btn btn-primary">
+      {% include icon.html name='list' %}
       All Blog Posts
     </a>
   </div>
