@@ -47,7 +47,17 @@
 <div class="result-gear d-none" aria-label="Sleep gear suggestions">
   <span>Helpful for protecting naps:</span>
   {% for product in site.data.affiliate_products limit:2 %}
-  <a href="{{ product.url }}{% if affiliate_tag != "" %}&amp;tag={{ affiliate_tag }}{% endif %}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"calculator_result"}'>{{ product.name | downcase }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
+  {% assign product_href = product.url %}
+    {% if affiliate_tag != "" %}
+      {% unless product_href contains "tag=" %}
+        {% if product_href contains "?" %}
+          {% assign product_href = product_href | append: "&amp;tag=" | append: affiliate_tag %}
+        {% else %}
+          {% assign product_href = product_href | append: "?tag=" | append: affiliate_tag %}
+        {% endif %}
+      {% endunless %}
+    {% endif %}
+    <a href="{{ product_href }}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"calculator_result"}'>{{ product.name | downcase }}</a>{% unless forloop.last %}<span aria-hidden="true">·</span>{% endunless %}
   {% endfor %}
-  {% if affiliate_tag != "" %}<small>As an Amazon Associate, TinyRests earns from qualifying purchases.</small>{% endif %}
+  {% if affiliate_tag != "" %}<small>Paid links: as an Amazon Associate, TinyRests earns from qualifying purchases.</small>{% endif %}
 </div>

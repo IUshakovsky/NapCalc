@@ -2,10 +2,20 @@
 {% assign affiliate_tag = site.amazon_associates_tag | default: "" %}
 <aside class="affiliate-gear" aria-labelledby="affiliate-gear-heading">
   <h2 id="affiliate-gear-heading">Sleep gear parents often compare</h2>
-  {% if affiliate_tag != "" %}<p class="affiliate-disclosure">As an Amazon Associate, TinyRests earns from qualifying purchases. Placement is never sold.</p>{% endif %}
+  {% if affiliate_tag != "" %}<p class="affiliate-disclosure">As an Amazon Associate, TinyRests earns from qualifying purchases. These are paid links; placement is never sold.</p>{% endif %}
   <div class="gear-grid">
     {% for product in site.data.affiliate_products %}
-    <a class="gear-card" href="{{ product.url }}{% if affiliate_tag != "" %}&amp;tag={{ affiliate_tag }}{% endif %}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"{{ include.location | default: "unknown" }}"}'>
+    {% assign product_href = product.url %}
+    {% if affiliate_tag != "" %}
+      {% unless product_href contains "tag=" %}
+        {% if product_href contains "?" %}
+          {% assign product_href = product_href | append: "&amp;tag=" | append: affiliate_tag %}
+        {% else %}
+          {% assign product_href = product_href | append: "?tag=" | append: affiliate_tag %}
+        {% endif %}
+      {% endunless %}
+    {% endif %}
+    <a class="gear-card" href="{{ product_href }}" target="_blank" rel="sponsored nofollow noopener" data-ga-event="affiliate_click" data-ga-params='{"product_id":"{{ product.id }}","location":"{{ include.location | default: "unknown" }}"}'>
       <strong>{{ product.name }}</strong>
       <span>{{ product.description }}</span>
       <em>{{ product.cta }}</em>
