@@ -31,5 +31,5 @@
 
 ## Commercial state
 
-- Amazon product links currently have no Associates tag. Add the real tag in `_data/affiliate_products.yml` only when an account exists.
+- Amazon product links currently have no Associates tag. Add the real tag as `amazon_associates_tag` in `_config.yml` only when an account exists.
 - Email capture uses FormSubmit. FormSubmit may require activation/confirmation for the destination inbox before production signups arrive.
