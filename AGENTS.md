@@ -25,9 +25,22 @@
 ## Analytics and privacy
 
 - GA4 measurement ID is configured in `_config.yml`; loading logic is in `_includes/analytics.html`.
+- GA4 property: `properties/487194395`; web stream: `11100642575`; measurement ID: `G-J3YBQMC1PM`.
+- Analytics intentionally loads only on `tinyrests.com` and `www.tinyrests.com`; localhost and staging hosts must not contaminate production data.
+- `content_group` must be passed in the GA `config` call. Do not move it back to `gtag('set', ...)`; that left the standard Content group dimension unset.
 - Event instrumentation is split between `assets/js/script.js` (calculator/forms) and `assets/js/analytics-events.js` (passive links/reading).
 - Calculator schedule parameters (`age`, `wakeTime`, `bedTime`, `napCount`, `napLength`) are deliberately stripped from the GA `page_location`; do not re-add them.
 - Exact schedule values should remain local unless the user explicitly exports, shares, or emails the schedule.
+- Event-scoped custom dimensions configured in GA4: `age_months`, `naps`, `trigger`, `error_type`, `custom_naps`, `custom_nap_length`, `product_id`, `location`, `source`, `method`, `target_age`, `guide`, `post_slug`, `source_post`, `domain`, `percent`.
+- Event-scoped custom metrics configured in GA4: `nap_length` and `final_wake_window`, both in minutes.
+- Key events configured in GA4: `calculator_completed` (once per session), `email_signup` (once per session), `contact_form_submitted` (once per session), and `affiliate_click` (once per event).
+- GA4 event/user data retention is set to 14 months.
+
+## Search Console
+
+- `https://tinyrests.com/` is verified for the shared automation service account as `siteOwner`.
+- `google1db0b37d57c57aa6.html` is the live Google verification file and must remain deployed permanently; Google periodically rechecks it.
+- Local MCP credentials/config live outside git or in ignored `.devin/*.local.json` files. Never commit service-account keys or local MCP config.
 
 ## Commercial state
 
