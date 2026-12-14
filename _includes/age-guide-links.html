@@ -6,7 +6,7 @@
     {% for guide in guides %}
     <a class="age-guide-link{% if page.url == guide.url %} current{% endif %}" href="{{ guide.url | relative_url }}" data-ga-event="age_guide_clicked" data-ga-params='{"source":"{{ include.source | default: "unknown" }}","target_age":"{{ guide.age_months }}"}'>
       <strong>{{ guide.short_label }}</strong>
-      <span>{{ guide.naps_label }}</span>
+      <span>{{ guide.naps_label }} naps</span>
     </a>
     {% endfor %}
   </div>

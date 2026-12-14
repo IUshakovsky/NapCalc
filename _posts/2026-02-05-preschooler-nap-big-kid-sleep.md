@@ -207,9 +207,11 @@ Share your home schedule and night sleep challenges. Request naps start before 1
 
 ## Ready to Find Your Perfect Schedule?
 
-Preschooler nap transitions are messy, but they're manageable. Prioritize the 24-hour total of 10–13 hours, use quiet time as a flexible bridge, keep routines rock-solid, and adjust naps to be earlier and shorter when needed.
+Preschooler nap transitions are messy, but they're manageable. Prioritize the 24-hour total of 10–13 hours, use quiet time as a flexible bridge, keep routines consistent, and adjust naps to be earlier and shorter when needed.
 
-Want age-appropriate wake windows and sample schedules you can test this week? [Try TinyRests]({{ '/' | relative_url }}) to calculate optimal timing for your preschooler's current sleep needs and start ending bedtime battles tonight.
+For concrete timing examples, compare the [2-year-old nap schedule]({{ '/nap-schedule/2-year-old/' | relative_url }}), the [2.5-year-old nap schedule]({{ '/nap-schedule/2-5-year-old/' | relative_url }}), and the [3-year-old nap schedule]({{ '/nap-schedule/3-year-old/' | relative_url }}).
+
+Want age-appropriate wake windows and sample schedules you can test this week? [Try TinyRests]({{ '/' | relative_url }}) to calculate timing for your preschooler's current sleep needs.
 
 ---
 

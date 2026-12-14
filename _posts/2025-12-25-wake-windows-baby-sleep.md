@@ -184,7 +184,9 @@ All babies are different. Some naturally need slightly more or less sleep than a
 
 Wake windows are one of the most powerful yet underused tools for improving baby sleep. By matching wake times to your baby's developmental stage and individual cues, you'll see faster sleep onset, longer naps, and more predictable nights.
 
-Start with the age-based ranges in this guide. Observe your baby's sleep cues. Make small 10-15 minute adjustments and track results for a week. Most families find their baby's optimal wake window within days, transforming sleep from a daily battle to a predictable rhythm.
+Start with the age-based ranges in this guide. Observe your baby's sleep cues. Make small 10-15 minute adjustments and track results for a week. Most families find a workable range within days and can then stop watching the clock so closely.
+
+For sample days built around those ranges, compare the [10-month-old nap schedule]({{ '/nap-schedule/10-month-old/' | relative_url }}), the [16-month-old one-nap schedule]({{ '/nap-schedule/16-month-old/' | relative_url }}), or browse all [nap schedules by age]({{ '/nap-schedule/' | relative_url }}).
 
 Ready to stop guessing about nap timing? [Try TinyRests]({{ '/' | relative_url }}) to find age-appropriate wake windows and nap schedules for your baby's exact age.
 

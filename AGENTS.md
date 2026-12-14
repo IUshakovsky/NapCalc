@@ -32,6 +32,7 @@
 - Calculator schedule parameters (`age`, `wakeTime`, `bedTime`, `napCount`, `napLength`) are deliberately stripped from the GA `page_location`; do not re-add them.
 - Exact schedule values should remain local unless the user explicitly exports, shares, or emails the schedule.
 - Event-scoped custom dimensions configured in GA4: `age_months`, `naps`, `trigger`, `error_type`, `custom_naps`, `custom_nap_length`, `product_id`, `location`, `source`, `method`, `target_age`, `guide`, `post_slug`, `source_post`, `domain`, `percent`.
+- `custom_naps` and `custom_nap_length` are string flags (`yes`/`no`), not booleans; GA4 custom dimensions handle strings consistently.
 - Event-scoped custom metrics configured in GA4: `nap_length` and `final_wake_window`, both in minutes.
 - Key events configured in GA4: `calculator_completed` (once per session), `email_signup` (once per session), `contact_form_submitted` (once per session), and `affiliate_click` (once per event).
 - GA4 event/user data retention is set to 14 months.

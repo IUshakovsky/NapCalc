@@ -317,6 +317,8 @@ Most transitions take 2-6 weeks. Some take longer. That's normal.
 
 If your toddler is ready (multiple signs, not just one rough week), trust the process. Small, gradual changes prevent meltdowns and protect nighttime sleep.
 
+The age-specific transition pages can help you choose a realistic starting point: compare the [1-year-old schedule]({{ '/nap-schedule/12-month-old/' | relative_url }}), [13-month-old schedule]({{ '/nap-schedule/13-month-old/' | relative_url }}), [14-month-old schedule]({{ '/nap-schedule/14-month-old/' | relative_url }}), [15-month-old schedule]({{ '/nap-schedule/15-month-old/' | relative_url }}), [16-month-old schedule]({{ '/nap-schedule/16-month-old/' | relative_url }}), and [18-month-old schedule]({{ '/nap-schedule/18-month-old/' | relative_url }}).
+
 Ready to stop guessing about wake windows? [Use TinyRests]({{ '/' | relative_url }}) to calculate age-appropriate timing and find a nap schedule that matches your toddler's current developmental stage.
 
 **Related:** For younger babies, see our guide on [Understanding Wake Windows]({% post_url 2025-12-25-wake-windows-baby-sleep %}).

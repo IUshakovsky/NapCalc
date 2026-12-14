@@ -432,8 +432,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     trackEvent('calculator_submitted', {
       age_months: age,
-      custom_naps: !isNaN(customNaps),
-      custom_nap_length: !isNaN(customNapLength),
+      custom_naps: !isNaN(customNaps) ? 'yes' : 'no',
+      custom_nap_length: !isNaN(customNapLength) ? 'yes' : 'no',
       trigger: e.isTrusted ? 'manual' : 'auto'
     });
 

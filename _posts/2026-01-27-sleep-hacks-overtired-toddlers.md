@@ -161,7 +161,7 @@ Offer a daily quiet time and shift bedtime earlier temporarily. Many children dr
 
 **Days 5–7:** Begin gentle fading of parental presence at lights‑out. Keep weekend schedule within 30–60 minutes of weekdays.
 
-Track wake times and naps so you can see patterns emerge. When you're ready to map age‑appropriate wake windows and build a personalized nap schedule, [try our calculator]({{ '/' | relative_url }}) to guide your reset.
+Track wake times and naps so you can see patterns emerge. For a realistic age-based ceiling on the final wake window, compare the [18-month-old schedule]({{ '/nap-schedule/18-month-old/' | relative_url }}), [2-year-old schedule]({{ '/nap-schedule/2-year-old/' | relative_url }}), or [2.5-year-old schedule]({{ '/nap-schedule/2-5-year-old/' | relative_url }}). When you're ready to map age‑appropriate wake windows and build a personalized nap schedule, [try our calculator]({{ '/' | relative_url }}) to guide your reset.
 
 ---
 

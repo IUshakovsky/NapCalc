@@ -159,6 +159,8 @@ Yes. Young children's melatonin drops sharply with evening light—even at relat
 
 Balancing naps and nighttime sleep in toddlers is about timing, not tug-of-war. Keep daily totals in range, place the nap in the early afternoon, protect a calming routine, and dim evening light. Small, steady tweaks usually solve the biggest struggles.
 
+If the conflict depends on developmental stage, compare the [15-month-old]({{ '/nap-schedule/15-month-old/' | relative_url }}), [18-month-old]({{ '/nap-schedule/18-month-old/' | relative_url }}), and [2-year-old nap schedules]({{ '/nap-schedule/2-year-old/' | relative_url }}) before changing bedtime.
+
 When you're ready to map out age-appropriate nap timing, [try TinyRests]({{ '/' | relative_url }}) to calculate wake windows and plan a balanced day.
 
 ---

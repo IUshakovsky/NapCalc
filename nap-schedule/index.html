@@ -2,7 +2,7 @@
 layout: default
 seo_title: "Baby and Toddler Nap Schedules by Age | TinyRests"
 title: "Nap schedules by age"
-description: "Age-based baby and toddler nap schedule guides for 4 months through 2 years, with sample days, wake windows, calculator presets, and cited sleep guidance."
+description: "Age-based baby and toddler nap schedule guides for 4 months through 3 years, with sample days, wake windows, calculator presets, and cited sleep guidance."
 permalink: /nap-schedule/
 ---
 
@@ -20,6 +20,42 @@ permalink: /nap-schedule/
 {% include age-guide-links.html source="age_hub" %}
 
 <section class="age-guide-content">
+  <h2>Compare schedules by age</h2>
+  <p>Use the table to narrow the right starting point before opening a full guide. The nap count and wake-window columns are planning ranges, while total sleep guidance comes from professional consensus recommendations.</p>
+  <div class="table-responsive">
+    <table class="schedule-table age-comparison-table">
+      <thead>
+        <tr>
+          <th>Age</th>
+          <th>Typical naps</th>
+          <th>Wake windows</th>
+          <th>Total sleep guide</th>
+          <th>Sample anchors</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% assign comparison_guides = site.nap_schedules | sort: 'age_months' %}
+        {% for guide in comparison_guides %}
+        <tr>
+          <td><a href="{{ guide.url | relative_url }}">{{ guide.short_label }}</a></td>
+          <td>{{ guide.naps_label }}</td>
+          <td>{{ guide.wake_range }}</td>
+          <td>{{ guide.sleep_range }}</td>
+          <td>{{ guide.sample_day }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Choose the right starting point</h2>
+  <ul>
+    <li><strong>4–9 months:</strong> start here when naps are still consolidating and the day may include three or more naps.</li>
+    <li><strong>10–12 months:</strong> use these pages for a stable two-nap baseline before assuming a first birthday means one nap.</li>
+    <li><strong>13–18 months:</strong> start here for the 2-to-1 transition, mixed schedule weeks, and short-nap troubleshooting.</li>
+    <li><strong>2–3 years:</strong> use these pages for one-nap schedules, quiet time, nap refusal, and the gradual end of daytime sleep.</li>
+  </ul>
+
   <h2>How to use these schedules</h2>
   <p>Start with the age closest to your child's actual age. If your baby was born prematurely, use adjusted age when deciding whether a schedule is realistic and ask your pediatrician when the right time is to shift toward chronological age.</p>
   <p>Wake windows here are practical planning ranges, not medical measurements. Total sleep guidance is more firmly grounded: the <a href="https://sleepeducation.org/how-much-sleep-children-need/" target="_blank" rel="noopener">American Academy of Sleep Medicine recommends 12–16 hours per 24 hours for babies 4–12 months</a> and 11–14 hours for children 1–2 years, including naps. The <a href="https://www.cdc.gov/sleep/about/" target="_blank" rel="noopener">CDC publishes the same age bands</a>.</p>

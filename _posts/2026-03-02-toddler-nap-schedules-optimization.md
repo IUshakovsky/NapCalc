@@ -165,9 +165,11 @@ Most toddlers transition around 15–18 months. Signs of readiness include consi
 
 ## The Bottom Line
 
-Naps work best when they respect biology: steady mornings, early-to-midday nap starts, protected evenings, and consistent routines. Small timing tweaks—15 minutes here, a dimmer lamp there—can transform bedtime battles into smooth landings while keeping your toddler on track for the 11–14 hours of daily sleep their developing brain needs.
+Naps work best when they respect biology: steady mornings, early-to-midday nap starts, protected evenings, and consistent routines. Small timing tweaks—15 minutes here, a dimmer lamp there—can make bedtime easier while keeping your toddler on track for the 11–14 hours of daily sleep their developing brain needs.
 
-Ready to find the right wake windows for your child's age? [Calculate wake windows]({{ '/' | relative_url }}) to build a nap schedule that works with your toddler's biology, not against it.
+For transition-stage examples, compare the [13-month-old mixed schedule]({{ '/nap-schedule/13-month-old/' | relative_url }}) with the more consolidated [16-month-old one-nap schedule]({{ '/nap-schedule/16-month-old/' | relative_url }}).
+
+Ready to find the right wake windows for your child's age? [Calculate wake windows]({{ '/' | relative_url }}) to build a nap schedule that works with your toddler's biology.
 
 ---
 

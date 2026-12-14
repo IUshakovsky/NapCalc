@@ -2678,21 +2678,43 @@ html.dark-mode .email-form-row input {
   line-height: 1.68;
 }
 
-.sample-schedule-table {
+.sample-schedule-table,
+.age-guide-content table {
   width: 100%;
   border-collapse: collapse;
   margin: 1rem 0 1.4rem;
+  font-size: 0.95rem;
 }
 
 .sample-schedule-table th,
-.sample-schedule-table td {
+.sample-schedule-table td,
+.age-guide-content th,
+.age-guide-content td {
   border-bottom: 1px solid var(--border-color);
   padding: 0.65rem 0.4rem;
   text-align: left;
 }
 
-.sample-schedule-table th {
+.sample-schedule-table th,
+.age-guide-content th {
   color: var(--dark-text);
+}
+
+.age-guide-content tr:nth-child(even) {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+html.dark-mode .age-guide-content tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.age-comparison-table {
+  min-width: 700px;
 }
 
 .age-adjacent-links {

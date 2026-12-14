@@ -1,10 +1,10 @@
 ---
-title: "12-Month-Old Nap Schedule"
-seo_title: "12 Month Old Nap Schedule: 2 Naps or 1? | TinyRests"
-description: "A realistic 12-month-old nap schedule with 2 naps, signs it is too early to drop to 1, sample times, wake windows, and authoritative sleep guidance."
+title: "1-Year-Old Nap Schedule (12 Months)"
+seo_title: "1 Year Old Nap Schedule: 12 Months, 2 Naps or 1? | TinyRests"
+description: "A realistic 1-year-old nap schedule for 12 months, with 2 naps, signs it is too early to drop to 1, sample times, wake windows, and authoritative guidance."
 date: 2026-12-12
 age_months: 12
-short_label: "12 months"
+short_label: "1 year"
 naps_label: "2"
 wake_range: "3–4h"
 sleep_range: "12–16h"
@@ -17,7 +17,7 @@ image_alt: "A child sitting near a window in warm evening light during a nap tra
 
 ## Example 12-month-old schedule
 
-A first birthday does not automatically mean a child is ready for one nap. Many 12-month-olds still do best with two. This sample uses a 7:00 wake-up and a slightly later bedtime to fit the second nap.
+A first birthday does not automatically mean a child is ready for one nap. Many 12-month-olds still do best with two. This is the same stage many parents search for as a 1-year-old nap schedule. The sample uses a 7:00 wake-up and a slightly later bedtime to fit the second nap.
 
 | Time | Part of the day |
 |---|---|

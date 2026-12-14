@@ -7,7 +7,7 @@
 - The calculator uses child age, wake-up time, desired bedtime, optional nap count, and optional average nap length.
 - Calculations happen in the browser. Entered values are not sent to a TinyRests server.
 - Schedule links encode calculator values in the URL so parents can share them with caregivers.
-- Age guides cover 4, 5, 6, 7, 8, 9, 12, 15, 18, and 24 months.
+- Age guides cover 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 24, 30, and 36 months.
 - Wake windows are practical planning ranges, not medical measurements.
 - Total sleep guidance cited by TinyRests comes primarily from the American Academy of Sleep Medicine, CDC, AAP/HealthyChildren.org, and NICHD Safe to Sleep.
 
